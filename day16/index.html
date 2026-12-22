@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Day 16: हिमालयी अपवाह तंत्र — सिंधु, गंगा, ब्रह्मपुत्र (Complete Notes + PYQs + Quiz)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Google+Sans+Code:wght@500;600&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Serif+Devanagari:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --paper: #FFFFFF;
+  --band: #EDF3F8;
+  --ink: #101720;
+  --ink2: #223040;
+  --mute: #475569;
+  --hair: #CBD5E1;
+  --accent: #14539A;
+  --accent-text: #0C3A6E;
+  --accent-2: #B84714;
+  --accent-2-text: #7E2E0B;
+  --accent-3: #166550;
+  --accent-3-text: #0F4738;
+  --pad-x: clamp(20px, 8vw, 100px);
+}
+*, *::before, *::after { box-sizing: border-box; }
+html { background: var(--paper); color: var(--ink); font-size: 16px; scroll-behavior: smooth; }
+body {
+  margin: 0;
+  padding: 48px var(--pad-x) 84px;
+  font-family: "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  line-height: 1.7;
+  color: var(--ink2);
+  background: var(--paper);
+}
+.grid-12 { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 24px; }
+.col-left-4 { grid-column: 1 / span 4; }
+.col-right-8 { grid-column: 5 / span 8; }
+.col-half-l { grid-column: 1 / span 6; }
+.col-half-r { grid-column: 7 / span 6; }
+.measure { max-width: 72ch; }
+
+h1, h2, h3 { font-family: "Noto Serif Devanagari", Georgia, serif; color: var(--ink); margin: 0; text-wrap: pretty; }
+h1 { font-size: clamp(2.1rem, 4.6vw, 3.6rem); line-height: 1.18; font-weight: 700; }
+h1 .title-accent { color: var(--accent-text); }
+.deck { font-size: clamp(1rem, 1.35vw, 1.18rem); line-height: 1.62; color: var(--mute); max-width: 68ch; margin: 14px 0 0; }
+h2 { font-size: clamp(1.45rem, 2.4vw, 2.1rem); line-height: 1.3; font-weight: 700; padding-top: 14px; border-top: 2px solid var(--ink); margin-bottom: 18px; }
+h2 .h2-dot { display: inline-block; width: 11px; height: 11px; background: var(--accent); margin-right: 10px; vertical-align: middle; transform: translateY(-2px); }
+h2 .h2-dot.warm { background: var(--accent-2); }
+h2 .h2-dot.green { background: var(--accent-3); }
+h3 { font-size: 1.12rem; line-height: 1.4; font-weight: 700; color: var(--accent-text); margin: 0 0 8px; }
+h3.warm { color: var(--accent-2-text); }
+h3.green { color: var(--accent-3-text); }
+p { margin: 0 0 12px; }
+.mono { font-family: "Google Sans Code", monospace; font-size: 0.9em; font-weight: 600; color: var(--ink); white-space: nowrap; }
+
+.hero-header { border-top: 5px solid var(--accent); padding-top: 20px; }
+
+/* Play Quiz Tags */
+.play-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 22px;
+}
+.play-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 12px 22px;
+  border-radius: 8px;
+  font-family: "Noto Sans Devanagari", sans-serif;
+  font-size: 0.96rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.14s ease, opacity 0.14s ease;
+}
+.play-btn:hover { transform: translateY(-2px); opacity: 0.93; }
+.play-btn.pyq { background: var(--accent-2); color: #FFFFFF; }
+.play-btn.practice { background: var(--accent); color: #FFFFFF; }
+.play-btn.json-link { background: #F1F5F9; color: var(--ink); border: 1px solid var(--hair); font-size: 0.85rem; padding: 10px 14px; }
+
+/* Stats */
+.hero-stats {
+  margin-top: 26px; padding-top: 18px; border-top: 1px solid var(--hair);
+  display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px;
+}
+.stat-item { border-left: 3px solid var(--accent); padding-left: 14px; }
+.stat-item.warm { border-left-color: var(--accent-2); }
+.stat-item.green { border-left-color: var(--accent-3); }
+.stat-num { font-family: "Noto Serif Devanagari", Georgia, serif; font-size: clamp(1.4rem, 2.2vw, 1.95rem); font-weight: 700; line-height: 1.2; color: var(--ink); white-space: nowrap; }
+.stat-label { font-size: 0.84rem; color: var(--mute); margin-top: 4px; line-height: 1.4; }
+
+.sec { margin-top: 64px; }
+.full-bleed-band {
+  margin: 64px calc(-1 * var(--pad-x)) 0; padding: 50px var(--pad-x);
+  background: var(--band); border-top: 1px solid var(--hair); border-bottom: 1px solid var(--hair);
+}
+
+figure { margin: 28px 0 0; }
+.fig-title { font-family: "Noto Serif Devanagari", Georgia, serif; font-size: 1.15rem; font-weight: 700; color: var(--ink); margin: 0 0 10px; }
+.img-wrap { width: 100%; border: 1px solid #E2E8F0; background: #FFFFFF; overflow: hidden; }
+.img-wrap img { display: block; width: 100%; height: auto; }
+figcaption { font-size: 0.82rem; line-height: 1.5; color: var(--mute); margin-top: 9px; padding-top: 8px; border-top: 1px solid var(--hair); }
+
+.open-strip-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; margin-top: 22px; }
+.open-strip-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 30px; margin-top: 22px; }
+.open-col { border-top: 3px solid var(--accent); padding-top: 12px; }
+.open-col.warm { border-top-color: var(--accent-2); }
+.open-col.green { border-top-color: var(--accent-3); }
+
+ul.clean-list { list-style: none; padding: 0; margin: 10px 0 0; }
+ul.clean-list li { position: relative; padding-left: 18px; margin-bottom: 9px; line-height: 1.62; }
+ul.clean-list li::before { content: ""; position: absolute; left: 0; top: 0.68em; width: 7px; height: 7px; background: var(--accent); }
+ul.clean-list.warm li::before { background: var(--accent-2); }
+ul.clean-list.green li::before { background: var(--accent-3); }
+
+.table-wrap { width: 100%; overflow-x: auto; margin-top: 20px; }
+table { width: 100%; border-collapse: collapse; font-size: 0.91rem; text-align: left; }
+thead th { font-weight: 700; font-size: 0.86rem; color: var(--ink); border-bottom: 2px solid var(--ink); padding: 10px 14px 10px 0; vertical-align: bottom; }
+tbody td { padding: 10px 14px 10px 0; border-bottom: 1px solid var(--hair); vertical-align: top; line-height: 1.54; }
+td.num { font-family: "Google Sans Code", monospace; font-size: 0.84rem; white-space: nowrap; }
+
+.tag-extra {
+  display: inline-block; font-size: 0.72rem; font-weight: 700; padding: 2px 7px;
+  border-radius: 4px; background: #DBEAFE; color: #0C3A6E; vertical-align: middle; margin-left: 6px;
+}
+
+blockquote.note-quote {
+  margin: 26px 0 0; padding: 14px 0 14px 20px; border-left: 4px solid var(--accent-2);
+  font-family: "Noto Serif Devanagari", Georgia, serif; font-size: clamp(1.1rem, 1.7vw, 1.34rem); line-height: 1.52; color: var(--ink);
+}
+blockquote.note-quote footer { font-family: "Noto Sans Devanagari", sans-serif; font-size: 0.82rem; color: var(--mute); margin-top: 6px; }
+
+.source-note { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--hair); font-size: 0.84rem; color: var(--mute); line-height: 1.62; }
+
+@media screen and (max-width: 860px) {
+  .hero-stats, .open-strip-3, .open-strip-2 { grid-template-columns: 1fr; gap: 18px; }
+  .col-left-4, .col-right-8, .col-half-l, .col-half-r { grid-column: 1 / -1; }
+}
+@media print {
+  @page { size: A4; margin: 12mm 8mm; }
+  .play-bar { display: none !important; }
+  img, svg { max-width: 100% !important; height: auto; }
+  tr, li, figure, blockquote { break-inside: avoid; }
+}
+</style>
+</head>
+<body>
+<main>
+  <header class="hero-header">
+    <h1>Day 16: हिमालयी अपवाह तंत्र I — <span class="title-accent">सिंधु, गंगा व ब्रह्मपुत्र</span></h1>
+    <p class="deck">NCERT (कक्षा 11 — <em>भारत : भौतिक पर्यावरण</em>) + Vision IAS के सभी 8 PDFs, अतिरिक्त UPSC हाई-यील्ड तथ्य, लेबलयुक्त मानचित्र/आरेख, <strong>20 वास्तविक PYQs (2005–2026)</strong> और <strong>12 नए Practice MCQs</strong> — GitHub Pages पर सीधे होस्ट करने के लिए पूर्णतः तैयार पैकेज।</p>
+
+    <div class="play-bar">
+      <a class="play-btn pyq" href="quiz.html?file=quizzes/day16_pyq_test.json">▶ Play PYQ Test (20 Real PYQs)</a>
+      <a class="play-btn practice" href="quiz.html?file=quizzes/day16_practice_quiz.json">▶ Play Practice Quiz (12 MCQs)</a>
+      <a class="play-btn json-link" href="quizzes/day16_pyq_test.json" download>⬇ PYQ JSON</a>
+      <a class="play-btn json-link" href="quizzes/day16_practice_quiz.json" download>⬇ Practice JSON</a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat-item"><div class="stat-num">77% : 23%</div><div class="stat-label">बंगाल की खाड़ी बनाम अरब सागर अपवाह</div></div>
+      <div class="stat-item warm"><div class="stat-num">14 द्रोणियाँ</div><div class="stat-label">प्रमुख नदी द्रोणी (&gt;20,000 वर्ग किमी.)</div></div>
+      <div class="stat-item green"><div class="stat-num">2,900 किमी.</div><div class="stat-label">ब्रह्मपुत्र (कुल लंबाई में सर्वाधिक)</div></div>
+      <div class="stat-item"><div class="stat-num">2,525 किमी.</div><div class="stat-label">गंगा (भारत की सबसे बड़ी नदी द्रोणी)</div></div>
+    </div>
+
+    <figure>
+      <div class="fig-title">लेबलयुक्त मानचित्र: सिंधु, गंगा और ब्रह्मपुत्र नदी तंत्र (उद्गम, महाखड्ड व संगम सहित)</div>
+      <div class="img-wrap">
+        <img src="images/himalayan_rivers_labeled.png" alt="Labeled Himalayan river systems map showing Indus, Ganga and Brahmaputra">
+      </div>
+      <figcaption>अलग लिंक की गई फाइल: <code>images/himalayan_rivers_labeled.png</code>। पश्चिम में सिंधु (अरब सागर), मध्य में गंगा-यमुना, और पूर्व में नामचा बरवा के तीक्ष्ण मोड़ के साथ ब्रह्मपुत्र (सुंदरबन डेल्टा)।</figcaption>
+    </figure>
+  </header>
+
+  <!-- SECTION 1 -->
+  <section class="sec">
+    <h2><span class="h2-dot"></span>1. अपवाह वर्गीकरण, इंडो-ब्रह्म विकास और नदी स्थलाकृतियाँ</h2>
+    <div class="grid-12">
+      <div class="col-half-l">
+        <h3>अपवाह द्रोणी एवं जल-विभाजक</h3>
+        <ul class="clean-list">
+          <li><strong>अपवाह द्रोणी (Drainage Basin) व जल-संभर (Watershed):</strong> एक द्रोणी को दूसरी से अलग करने वाली सीमा <strong>जल-विभाजक</strong> कहलाती है। बड़ी नदियों का जलग्रहण क्षेत्र नदी द्रोणी और छोटी नदियों/नालों का क्षेत्र जल-संभर कहलाता है।</li>
+          <li><strong>प्रमुख जल-विभाजक:</strong> <strong>दिल्ली कटक, अरावली एवं सह्याद्रि</strong> — बंगाल की खाड़ी (<strong>77%</strong>) व अरब सागर (<strong>23%</strong>) के बीच।</li>
+          <li><strong>प्रमुख नदी द्रोणी (<span class="mono">14</span>):</strong> <span class="mono">&gt;20,000 वर्ग किमी.</span> — गंगा, सिंधु, ब्रह्मपुत्र, गोदावरी, कृष्णा, महानदी, नर्मदा, तापी, कावेरी, पेन्नार, ब्राह्मणी, माही, साबरमती, बराक, सुवर्णरेखा।</li>
+          <li><strong>मध्यम (<span class="mono">44</span>) व लघु:</strong> मध्यम = <span class="mono">2,000–20,000 वर्ग किमी.</span> (कालिंदी, पेरियार, मेघना); लघु = <span class="mono">&lt;2,000 वर्ग किमी.</span>।</li>
+        </ul>
+      </div>
+      <div class="col-half-r">
+        <h3 class="warm">इंडो-ब्रह्म / शिवालिक नदी परिकल्पना</h3>
+        <ul class="clean-list warm">
+          <li><strong>मायोसीन कल्प (<span class="mono">2.4 करोड़–50 लाख</span> वर्ष पूर्व):</strong> एक विशाल नदी <strong>शिवालिक या इंडो-ब्रह्म</strong> असम से पंजाब तक अनुदैर्ध्य बहकर सिंध की खाड़ी में गिरती थी।</li>
+          <li><strong>प्रमाण:</strong> शिवालिक पहाड़ियों की निरंतरता, सरोवरी उद्गम व जलोढ़ निक्षेप (रेत, मृत्तिका, चिकनी मिट्टी, गोलाश्म व कोंग्लोमरेट)।</li>
+          <li><strong>विभाजन 1:</strong> प्लीस्टोसीन काल में <strong>पोटवार पठार (दिल्ली रिज)</strong> के उत्थान से सिंधु व गंगा अलग हुए।</li>
+          <li><strong>विभाजन 2:</strong> मध्य प्लीस्टोसीन में राजमहल पहाड़ियों और मेघालय पठार के बीच <strong>माल्दा गैप</strong> के अधोक्षेपण से गंगा व ब्रह्मपुत्र बंगाल की खाड़ी की ओर मुड़ गए।</li>
+        </ul>
+      </div>
+    </div>
+
+    <figure>
+      <div class="fig-title">लेबलयुक्त आरेख: युवावस्था के महाखड्ड से लेकर मैदानी गोखुर झील व डेल्टा तक नदी की यात्रा</div>
+      <div class="img-wrap">
+        <img src="images/river_landforms_labeled.png" alt="Labeled diagram of river landforms from gorge to delta">
+      </div>
+      <figcaption>अलग लिंक की गई फाइल: <code>images/river_landforms_labeled.png</code>। पर्वतीय क्षेत्र में अपरदनात्मक (महाखड्ड, V-घाटी, क्षिप्रिका, जलप्रपात) व मैदानी क्षेत्र में निक्षेपात्मक (बाढ़कृत मैदान, गोखुर झील, गुम्फित वाहिका, डेल्टा)।</figcaption>
+    </figure>
+
+    <figure>
+      <div class="fig-title">डेल्टा के 4 प्रमुख प्रकार (Vision IAS, पृष्ठ 101)</div>
+      <div class="img-wrap">
+        <img src="images/delta_types_diagram.svg" alt="Four types of delta diagram">
+      </div>
+      <figcaption>अलग लिंक की गई फाइल: <code>images/delta_types_diagram.svg</code>। चापाकार (गंगा, सिंधु, नील), पंजाकार (मिसीसिपी), ज्वारनदमुखीय (नर्मदा, ताप्ती, अमेज़न) और दंताकार (टाइबर)।</figcaption>
+    </figure>
+  </section>
+
+  <!-- SECTION 2: INDUS -->
+  <section class="sec">
+    <h2><span class="h2-dot"></span>2. सिंधु नदी तंत्र (Indus River System)</h2>
+    <p class="measure"><strong>उद्गम:</strong> तिब्बत में कैलाश पर्वत श्रेणी, <strong>बोखर चू हिमनद</strong> (<span class="mono">31°15' उ., 80°40' पू., 4,164 मी.</span>); तिब्बती नाम <strong>सिंगी खंबान (शेर मुख)</strong>। कुल क्षेत्रफल <span class="mono">11,65,000 वर्ग किमी.</span> (भारत में <span class="mono">3,21,289</span>); कुल लंबाई <span class="mono">2,880 किमी.</span> (भारत में <span class="mono">1,114 किमी.</span>)। गिलगित के पास <strong><span class="mono">5,200 मी.</span> गहरा महाखड्ड</strong> → चिल्लस (दर्दिस्तान) से पाकिस्तान में प्रवेश → अटक के पास बाहर → <strong>मीठनकोट</strong> में पंचनद का जल → कराची के पूर्व अरब सागर में।</p>
+    <p class="measure"><strong>दाएँ तट की सहायक नदियाँ:</strong> श्योक, गिलगित, हुंजा, नुब्रा, शिगार, गास्टिंग, काबुल, खुर्रम, तोची, गोमल, विबोआ, संगर। <strong>बाएँ तट:</strong> सुरू, द्रास, जास्कर व पंचनद।</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>नदी (वैदिक नाम)</th><th>उद्गम स्थल</th><th>मार्ग व संगम</th><th>परियोजनाएँ / विशेष तथ्य</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>झेलम</strong> (वितस्ता)</td><td>वेरीनाग / शेषनाग झील (पीर पंजाल)</td><td>श्रीनगर व वूलर झील → पाक में झंग के पास चेनाब में</td><td><strong>तुलबुल</strong> एवं <strong>उरी</strong> परियोजनाएँ</td></tr>
+          <tr><td><strong>चेनाब</strong> (अस्कनी)</td><td>बारालाचा ला से चंद्र व भागा (तांडी में संगम)</td><td>चंद्रभागा; भारत में <span class="mono">1,180 किमी.</span></td><td><strong>सिंधु की सबसे बड़ी सहायक</strong>; सलाल, बगलिहार, दुलहस्ती, रतले</td></tr>
+          <tr><td><strong>रावी</strong> (पुरुषणी)</td><td>रोहतांग दर्रे के पश्चिम (कुल्लू पहाड़ियाँ)</td><td>चंबा घाटी (पीर पंजाल–धौलाधार) → सराय सिंधु में चेनाब में</td><td>भारत में <span class="mono">725 किमी.</span>; <strong>रंजीत सागर (थीन) बांध</strong></td></tr>
+          <tr><td><strong>व्यास</strong> (विपासा)</td><td>रोहतांग के पास व्यास कुंड (<span class="mono">4,000 मी.</span>)</td><td>कुल्लू–कांगड़ा घाटी; काती/लारगी महाखड्ड; <strong>हरिके</strong> में सतलुज में</td><td><strong>पूर्णतः भारत में प्रवाह</strong>; हरिके बैराज → <strong>इंदिरा गाँधी नहर</strong></td></tr>
+          <tr><td><strong>सतलुज</strong> (सताद्रु/सुतुद्रि)</td><td>राक्षस ताल (मानसरोवर, <span class="mono">4,555 मी.</span>)</td><td>लॉगचेन खंबाब; <span class="mono">400 किमी.</span> सिंधु समांतर; <strong>शिपकिला दर्रे</strong> से प्रवेश</td><td>पूर्ववर्ती (<span class="mono">1,450 किमी.</span>, भारत <span class="mono">1,050</span>); भाखड़ा नांगल, नाथपा झाकरी, कोल डैम, सरहिंद</td></tr>
+          <tr><td><strong>घग्गर</strong> (सरस्वती)</td><td>अंबाला के पास शिवालिक गिरिपद</td><td>आंतरिक अपवाह; करनाल में पुनः प्रकट, हनुमानगढ़ में विलीन</td><td>सिंधु की प्राचीन सहायक नदी मानी जाती है</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:16px;"><strong>सिंधु जल संधि (1960) <span class="tag-extra">Extra UPSC Fact</span>:</strong> विश्व बैंक की मध्यस्थता से हुई। <strong>पूर्वी नदियाँ</strong> (रावी, व्यास, सतलुज) भारत को तथा <strong>पश्चिमी नदियाँ</strong> (सिंधु, झेलम, चेनाब) पाकिस्तान को आवंटित हुईं (भारत को सीमित गैर-उपभोगी/जल-विद्युत उपयोग का अधिकार)।</p>
+  </section>
+
+  <!-- SECTION 3: GANGA -->
+  <section class="sec">
+    <h2><span class="h2-dot warm"></span>3. गंगा नदी तंत्र एवं पंच प्रयाग (Ganga River System)</h2>
+    <p class="measure"><strong>उद्गम व लंबाई:</strong> गोमुख के पास <strong>गंगोत्री हिमनद (<span class="mono">3,900 मी.</span>)</strong> से <strong>भागीरथी</strong> नाम से। कुल लंबाई <strong><span class="mono">2,525 किमी.</span></strong> (उत्तराखंड <span class="mono">110</span> + UP <span class="mono">1,450</span> + बिहार <span class="mono">445</span> + प. बंगाल <span class="mono">520</span>)। केवल भारत में द्रोणी <strong><span class="mono">8.6 लाख वर्ग किमी.</span></strong> (सबसे बड़ी)। हरिद्वार से मैदान में → बंगाल में <strong>भागीरथी/हुगली</strong> व <strong>पद्मा</strong> वितरिकाएँ → सागर द्वीप के पास सुंदरबन डेल्टा।</p>
+
+    <figure>
+      <div class="fig-title">पंच प्रयाग संगम क्रम (उत्तर से दक्षिण): सतोपंथ से देवप्रयाग तक</div>
+      <div class="img-wrap">
+        <img src="images/panch_prayag_diagram.svg" alt="Panch Prayag SVG confluence diagram">
+      </div>
+      <figcaption>अलग लिंक की गई फाइल: <code>images/panch_prayag_diagram.svg</code>। UPSC Prelims ट्रिक: <strong>वि–नं–क–रु–दे</strong> (विष्णुप्रयाग → नंदप्रयाग → कर्णप्रयाग → रुद्रप्रयाग → देवप्रयाग)।</figcaption>
+    </figure>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>सहायक नदी</th><th>तट</th><th>उद्गम स्थल</th><th>संगम व विशेष तथ्य / परियोजनाएँ</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>यमुना</strong></td><td>दायाँ (सबसे लंबी/पश्चिमी)</td><td>यमुनोत्री (बंदरपूँछ ढाल, <span class="mono">6,316 मी.</span>)</td><td>प्रयाग में संगम। दाएँ: चंबल, सिंध, बेतवा, केन। बाएँ: हिंडन, रिंद, सेंगर, वरुणा</td></tr>
+          <tr><td><strong>चंबल</strong></td><td>यमुना (दायाँ)</td><td>मालवा पठार (महू, विंध्य श्रेणी)</td><td>इटावा में यमुना में; <strong>उत्खात भूमि (Ravine)</strong>। बांध: गांधी सागर, राणा प्रताप सागर, जवाहर सागर। सहायक: बनास, कालीसिंध, पार्वती</td></tr>
+          <tr><td><strong>सोन</strong></td><td>दायाँ</td><td>अमरकंटक पठार</td><td><span class="mono">780 किमी.</span>; जलप्रपातों सहित आरा (पटना पश्चिम) के पास सीधे गंगा में</td></tr>
+          <tr><td><strong>दामोदर</strong></td><td>हुगली (भ्रंश घाटी)</td><td>छोटानागपुर पठार (पूर्वी किनारा)</td><td><strong>‘बंगाल का शोक’</strong>; DVC द्वारा नियंत्रित। मुख्य सहायक: <strong>बराकर</strong></td></tr>
+          <tr><td><strong>रामगंगा</strong></td><td>बायाँ (प्रथम)</td><td>गढ़वाल पहाड़ियाँ (गैरसैंण)</td><td>कन्नौज के पास गंगा में; <strong>कालागढ़</strong> बांध</td></tr>
+          <tr><td><strong>घाघरा</strong></td><td>बायाँ</td><td>मापचाचुंगों हिमनद</td><td>सहायक: तिला, सेती, बेरी, <strong>शारदा (काली/सरयू — मिलाम/गौरीगंगा)</strong>। छपरा में गंगा में (अयोध्या)</td></tr>
+          <tr><td><strong>गंडक</strong></td><td>बायाँ</td><td>कालीगंडक + त्रिशूलगंगा (धौलागिरी–एवरेस्ट)</td><td>चंपारण से प्रवेश; सोनपुर (पटना) में गंगा में</td></tr>
+          <tr><td><strong>कोसी</strong></td><td>बायाँ (पूर्ववर्ती)</td><td>तिब्बत में एवरेस्ट उत्तर (अरुण धारा)</td><td><strong>‘बिहार का शोक’</strong>; अरुण + सोन कोसी + तमुर कोसी = <strong>सप्तकोसी</strong></td></tr>
+          <tr><td><strong>महानंदा</strong></td><td>बायाँ (अंतिम)</td><td>दार्जिलिंग पहाड़ियाँ</td><td>प. बंगाल में गंगा के बाएँ तट पर मिलने वाली अंतिम सहायक नदी</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:14px;"><strong>अतिरिक्त UPSC तथ्य <span class="tag-extra">Extra UPSC Fact</span>:</strong> <strong>टिहरी बांध</strong> भागीरथी नदी (उत्तराखंड) पर स्थित भारत का सबसे ऊँचा बांध है। <strong>फरक्का बैराज</strong> (प. बंगाल) हुगली नदी में जल प्रवाह बढ़ाने हेतु बना है। <strong>राष्ट्रीय जलमार्ग-1 (NW-1)</strong> गंगा–भागीरथी–हुगली पर (प्रयागराज से हल्दिया)। <strong>नमामि गंगे (जून 2014)</strong> के 8 स्तंभ: सीवेज ट्रीटमेंट, नदी-किनारा विकास, सतह सफ़ाई, जैव विविधता, वनीकरण, जन जागरूकता, औद्योगिक अपशिष्ट निगरानी और गंगा ग्राम।</p>
+  </section>
+
+  <!-- SECTION 4: BRAHMAPUTRA -->
+  <section class="sec">
+    <h2><span class="h2-dot green"></span>4. ब्रह्मपुत्र नदी तंत्र (Brahmaputra River System)</h2>
+    <p class="measure"><strong>उद्गम:</strong> कैलाश पर्वत श्रेणी में मानसरोवर झील के पास <strong>चेमायुंगडुंग हिमनद</strong>। कुल लंबाई <span class="mono">2,900 किमी.</span> (भारत में <span class="mono">916 किमी.</span>), द्रोणी <span class="mono">5,80,000 वर्ग किमी.</span> (भारत में <span class="mono">1,87,000 वर्ग किमी.</span>)।</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr><th>क्षेत्र / पड़ाव</th><th>स्थानीय नाम</th><th>प्रमुख सहायक नदियाँ</th><th>मुख्य विशेषता</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>तिब्बत</strong> (<span class="mono">1,200 किमी.</span>)</td><td><strong>सांग्पो (शोधक)</strong></td><td>रागोसांग्पो (दायाँ)</td><td>पूर्व दिशा में शुष्क व समतल मैदान से प्रवाह</td></tr>
+          <tr><td><strong>अरुणाचल</strong> (सादिया पश्चिम)</td><td><strong>सिशंग / दिशंग</strong></td><td>बाएँ: <strong>दिबांग (सिकांग) व लोहित</strong></td><td><strong>नामचा बरवा (<span class="mono">7,755 मी.</span>)</strong> के पास गहरा महाखड्ड → आगे ब्रह्मपुत्र नाम</td></tr>
+          <tr><td><strong>असम घाटी</strong> (<span class="mono">750 किमी.</span>)</td><td><strong>ब्रह्मपुत्र</strong></td><td>बाएँ: बूढ़ी दिहिंग, धनसरी (द.), कालांग। दाएँ: सुबनसिरी (पूर्ववर्ती), कामेंग, मानस, संकोश</td><td>बाढ़, मार्ग परिवर्तन, तटीय अपरदन; <strong>माजुली द्वीप</strong> व <strong>NW-2</strong> (सादिया–धुबरी) <span class="tag-extra">Extra</span></td></tr>
+          <tr><td><strong>बांग्लादेश</strong> (धुबरी से प्रवेश)</td><td><strong>जमुना</strong></td><td><strong>तीस्ता</strong> (दाहिने तट)</td><td>पद्मा (गंगा) से मिलकर बंगाल की खाड़ी में</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- FULL-BLEED BAND: QUIZ CTA & TRAPS -->
+  <section class="full-bleed-band">
+    <h2 style="border-top-color: var(--accent-text);"><span class="h2-dot warm"></span>5. UPSC Prelims Quick Traps व Interactive Quiz Zone</h2>
+    <div class="open-strip-2">
+      <div>
+        <h3>हिमालयी बनाम प्रायद्वीपीय व मुख्य Traps</h3>
+        <ul class="clean-list">
+          <li><strong>पूर्ववर्ती नदियाँ (Antecedent):</strong> सिंधु, सतलुज, कोसी, ब्रह्मपुत्र, सुबनसिरी।</li>
+          <li><strong>सिंधु की सबसे बड़ी सहायक:</strong> चेनाब (अस्कनी), न कि सतलुज।</li>
+          <li><strong>पूर्णतः भारत में बहने वाली पंचनद:</strong> केवल व्यास (विपासा)।</li>
+          <li><strong>बाएँ तट की प्रथम व अंतिम (गंगा):</strong> रामगंगा (कन्नौज) व महानंदा (प. बंगाल)।</li>
+          <li><strong>सोन बनाम दामोदर:</strong> सोन सीधे गंगा में (आरा); दामोदर हुगली में (फलता)।</li>
+        </ul>
+      </div>
+      <div>
+        <h3 class="warm">अब अपना Test Play करें (Bilingual EN/HI)</h3>
+        <p>नीचे दिए गए दोनों बटन अलग-अलग JSON फाइलों से सीधे जुड़कर <strong>interactive bilingual test</strong> चलाते हैं — हर प्रश्न में सही उत्तर व पूरी व्याख्या (English + Hindi) मिलेगी:</p>
+        <div class="play-bar" style="margin-top:16px;">
+          <a class="play-btn pyq" href="quiz.html?file=quizzes/day16_pyq_test.json">▶ Play PYQ Test (20 Real PYQs)</a>
+          <a class="play-btn practice" href="quiz.html?file=quizzes/day16_practice_quiz.json">▶ Play Practice Quiz (12 MCQs)</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="source-note">
+    <strong>एकीकृत स्रोत:</strong> NCERT कक्षा 11 (<em>भारत : भौतिक पर्यावरण</em>, Rationalised 2023–24, पृष्ठ 19–23), Vision IAS (पृष्ठ 100–107), और UPSC Prelims GS-I PYQs (1995–2026) डेटासेट। GitHub Pages के लिए सभी images और quiz JSON files अलग-अलग फोल्डर में linked हैं।
+  </footer>
+</main>
+</body>
+</html>

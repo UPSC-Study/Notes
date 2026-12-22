@@ -1,0 +1,430 @@
+{
+  "id": "Day16_Drainage_I_Practice_Quiz",
+  "title": "Day 16 Practice Quiz: हिमालयी अपवाह तंत्र (सिंधु, गंगा, ब्रह्मपुत्र)",
+  "subject": "Geography",
+  "source": "NCERT Class 11 & Vision IAS",
+  "plan": "free",
+  "schedule": "22 December 2026, 09:00 PM",
+  "questions": [
+    {
+      "type": "normal",
+      "question": "Consider the following statements regarding the classification of the Indian drainage system:\n\n1. Roughly 77% of India's drainage area is oriented towards the Bay of Bengal, while 23% discharges into the Arabian Sea.\n2. The Delhi Ridge, Aravalis, and Sahyadris act as the main water divide separating the Arabian Sea and Bay of Bengal drainage systems.\n3. Major river basins in India are those having a catchment area of more than 20,000 sq km, and they include 14 river basins.\n4. The Periyar and Kalindi rivers fall under the category of Major river basins.\n\nWhich of the statements given above are correct?",
+      "questionHindi": "भारतीय अपवाह तंत्र के वर्गीकरण के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n\n1. भारत के कुल अपवाह क्षेत्र का लगभग 77% भाग बंगाल की खाड़ी की ओर और 23% भाग अरब सागर की ओर उन्मुख है।\n2. दिल्ली कटक, अरावली और सह्याद्रि अरब सागर एवं बंगाल की खाड़ी अपवाह तंत्रों के बीच मुख्य जल-विभाजक का कार्य करते हैं।\n3. प्रमुख नदी द्रोणियों का अपवाह क्षेत्र 20,000 वर्ग किमी से अधिक होता है और इनमें 14 नदी द्रोणियाँ शामिल हैं।\n4. पेरियार और कालिंदी नदियाँ प्रमुख नदी द्रोणी की श्रेणी में आती हैं।\n\nउपर्युक्त में से कौन-से कथन सही हैं?",
+      "options": [
+        "1 and 2 only",
+        "1, 2 and 3 only",
+        "2, 3 and 4 only",
+        "1, 2, 3 and 4"
+      ],
+      "optionsHindi": [
+        "केवल 1 और 2",
+        "केवल 1, 2 और 3",
+        "केवल 2, 3 और 4",
+        "1, 2, 3 और 4"
+      ],
+      "answer": 1,
+      "explanation": "B. Only 1, 2 and 3\n\nAbout 77% of India's drainage drains into the Bay of Bengal and 23% into the Arabian Sea, separated by the Delhi Ridge, Aravalis and Sahyadris. There are 14 major river basins (>20,000 sq km). Statement 4 is incorrect because Kalindi, Periyar and Meghna are medium river basins (2,000–20,000 sq km; 44 basins total).",
+      "explanationHindi": "B. केवल 1, 2 और 3\n\nभारत के कुल अपवाह का लगभग 77% बंगाल की खाड़ी और 23% अरब सागर में जाता है, जिन्हें दिल्ली कटक, अरावली व सह्याद्रि अलग करते हैं। प्रमुख नदी द्रोणियों (>20,000 वर्ग किमी) की संख्या 14 है। कथन 4 गलत है क्योंकि कालिंदी, पेरियार और मेघना मध्यम नदी द्रोणी (2,000–20,000 वर्ग किमी) में आती हैं।"
+    },
+    {
+      "type": "normal",
+      "question": "According to the 'Indo-Brahma' (Siwalik) river hypothesis for the evolution of the Himalayan drainage system:\n\n1. A mighty river flowed longitudinally from Assam to Punjab and discharged into the Gulf of Sind during the Miocene period.\n2. Uplift of the Potwar Plateau (Delhi Ridge) in the Pleistocene period acted as a water divide between the Indus and Ganga drainage systems.\n3. Down-thrusting of the Malda Gap between the Rajmahal hills and the Meghalaya plateau diverted the Ganga and Brahmaputra systems towards the Bay of Bengal.\n\nWhich of the statements given above are correct?",
+      "questionHindi": "हिमालयी अपवाह तंत्र के विकास की 'इंडो-ब्रह्म' (शिवालिक) नदी परिकल्पना के अनुसार:\n\n1. मायोसीन कल्प में एक विशाल नदी असम से पंजाब तक अनुदैर्ध्य रूप से बहती थी और सिंध की खाड़ी में अपना जल विसर्जित करती थी।\n2. प्लीस्टोसीन काल में पोटवार पठार (दिल्ली रिज) के उत्थान ने सिंधु और गंगा अपवाह तंत्रों के बीच जल-विभाजक का कार्य किया।\n3. राजमहल पहाड़ियों और मेघालय पठार के मध्य माल्दा गैप के अधोक्षेपण से गंगा और ब्रह्मपुत्र तंत्रों का बंगाल की खाड़ी की ओर दिक्परिवर्तन हुआ।\n\nउपर्युक्त में से कौन-से कथन सही हैं?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "optionsHindi": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3"
+      ],
+      "answer": 3,
+      "explanation": "D. 1, 2 and 3\n\nAll three statements are correct as described in NCERT Class 11 (India: Physical Environment) and Vision IAS. The continuity of Siwalik sediments (sand, silt, clay, boulders, conglomerates) supports the Miocene Indo-Brahma river theory.",
+      "explanationHindi": "D. 1, 2 और 3\n\nतीनों कथन सही हैं। शिवालिक पहाड़ियों की निरंतरता और उनके जलोढ़ निक्षेप (रेत, मृत्तिका, गोलाश्म व कोंग्लोमरेट) मायोसीन कल्प की इंडो-ब्रह्म नदी परिकल्पना की पुष्टि करते हैं।"
+    },
+    {
+      "type": "table",
+      "question": "Consider the following pairs:\nHow many pairs given above are correctly matched?",
+      "questionHindi": "निम्नलिखित युग्मों पर विचार कीजिए:\nउपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+      "tableHeaders": [
+        "S.No.",
+        "Type of Delta",
+        "Characteristic / Example"
+      ],
+      "tableHeadersHindi": [
+        "क्र.",
+        "डेल्टा का प्रकार",
+        "विशेषता / उदाहरण"
+      ],
+      "tableRows": [
+        {
+          "en": [
+            "1",
+            "Arcuate Delta",
+            "Bow/arc shaped; Ganga, Indus, Nile"
+          ],
+          "hi": [
+            "1",
+            "चापाकार डेल्टा",
+            "धनुष/चाप जैसा आकार; गंगा, सिंधु, नील"
+          ]
+        },
+        {
+          "en": [
+            "2",
+            "Digitate (Bird-foot) Delta",
+            "Fine silt deposition; Mississippi river"
+          ],
+          "hi": [
+            "2",
+            "पंजाकार डेल्टा",
+            "बारीक जलोढ़ जमाव; मिसीसिपी नदी"
+          ]
+        },
+        {
+          "en": [
+            "3",
+            "Estuarine Delta",
+            "Long, narrow & partly submerged; Narmada, Tapi"
+          ],
+          "hi": [
+            "3",
+            "ज्वारनदमुखीय डेल्टा",
+            "लंबा, संकरा व आंशिक डूबा; नर्मदा, ताप्ती"
+          ]
+        },
+        {
+          "en": [
+            "4",
+            "Cuspate Delta",
+            "Shaped by waves; Brahmaputra main delta"
+          ],
+          "hi": [
+            "4",
+            "दंताकार डेल्टा",
+            "लहरों से वक्राकार; ब्रह्मपुत्र का मुख्य डेल्टा"
+          ]
+        }
+      ],
+      "options": [
+        "Only one",
+        "Only two",
+        "Only three",
+        "All four"
+      ],
+      "optionsHindi": [
+        "केवल एक",
+        "केवल दो",
+        "केवल तीन",
+        "सभी चार"
+      ],
+      "answer": 2,
+      "explanation": "C. Only three\n\nPairs 1, 2 and 3 are correctly matched. Pair 4 is incorrect because the classic example of a Cuspate Delta given in Vision IAS is the Tiber River, whereas the Ganga-Brahmaputra (Sundarban) delta is an Arcuate Delta.",
+      "explanationHindi": "C. केवल तीन\n\nयुग्म 1, 2 और 3 सही सुमेलित हैं। युग्म 4 गलत है क्योंकि दंताकार डेल्टा का प्रमुख उदाहरण टाइबर नदी है, जबकि गंगा-ब्रह्मपुत्र (सुंदरबन) डेल्टा चापाकार डेल्टा है।"
+    },
+    {
+      "type": "normal",
+      "question": "Which of the following are RIGHT-bank tributaries of the Indus River?\n\n1. Shyok\n2. Gilgit\n3. Zanskar\n4. Kabul\n5. Nubra\n\nSelect the correct answer using the code given below.",
+      "questionHindi": "निम्नलिखित में से कौन-सी सिंधु नदी की दाहिने तट (Right Bank) की सहायक नदियाँ हैं?\n\n1. श्योक\n2. गिलगित\n3. जास्कर\n4. काबुल\n5. नुब्रा\n\nनीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए।",
+      "options": [
+        "1, 2 and 4 only",
+        "1, 2, 4 and 5 only",
+        "2, 3 and 5 only",
+        "1, 2, 3, 4 and 5"
+      ],
+      "optionsHindi": [
+        "केवल 1, 2 और 4",
+        "केवल 1, 2, 4 और 5",
+        "केवल 2, 3 और 5",
+        "1, 2, 3, 4 और 5"
+      ],
+      "answer": 1,
+      "explanation": "B. Only 1, 2, 4 and 5\n\nRight-bank tributaries of the Indus include Shyok, Gilgit, Hunza, Nubra, Shigar, Gasting, Kabul, Khurram, Tochi, Gomal, Viboa and Sangar. Zanskar (along with Suru, Dras and Panchnad) is a LEFT-bank tributary of the Indus.",
+      "explanationHindi": "B. केवल 1, 2, 4 और 5\n\nश्योक, गिलगित, हुंजा, नुब्रा, शिगार, गास्टिंग, काबुल, खुर्रम, तोची, गोमल, विबोआ और संगर दाहिने तट की सहायक नदियाँ हैं। जास्कर (सुरू, द्रास व पंचनद के साथ) बाएँ तट की सहायक नदी है।"
+    },
+    {
+      "type": "table",
+      "question": "Consider the following pairs:\nHow many pairs given above are correctly matched?",
+      "questionHindi": "निम्नलिखित युग्मों पर विचार कीजिए:\nउपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+      "tableHeaders": [
+        "S.No.",
+        "River",
+        "Hydroelectric Project / Dam"
+      ],
+      "tableHeadersHindi": [
+        "क्र.",
+        "नदी",
+        "जल-विद्युत परियोजना / बांध"
+      ],
+      "tableRows": [
+        {
+          "en": [
+            "1",
+            "Jhelum",
+            "Tulbul and Uri projects"
+          ],
+          "hi": [
+            "1",
+            "झेलम",
+            "तुलबुल एवं उरी परियोजनाएँ"
+          ]
+        },
+        {
+          "en": [
+            "2",
+            "Chenab",
+            "Salal, Baglihar, Dulhasti & Ratle"
+          ],
+          "hi": [
+            "2",
+            "चेनाब",
+            "सलाल, बगलिहार, दुलहस्ती व रतले"
+          ]
+        },
+        {
+          "en": [
+            "3",
+            "Ravi",
+            "Ranjit Sagar (Thein) Dam"
+          ],
+          "hi": [
+            "3",
+            "रावी",
+            "रंजीत सागर (थीन) बांध"
+          ]
+        },
+        {
+          "en": [
+            "4",
+            "Sutlej",
+            "Nathpa Jhakri, Kol Dam & Sirhind"
+          ],
+          "hi": [
+            "4",
+            "सतलुज",
+            "नाथपा झाकरी, कोल डैम व सरहिंद"
+          ]
+        }
+      ],
+      "options": [
+        "Only one",
+        "Only two",
+        "Only three",
+        "All four"
+      ],
+      "optionsHindi": [
+        "केवल एक",
+        "केवल दो",
+        "केवल तीन",
+        "सभी चार"
+      ],
+      "answer": 3,
+      "explanation": "D. All four\n\nAll four pairs are accurately matched according to Vision IAS geography notes (pp. 103–104).",
+      "explanationHindi": "D. सभी चार\n\nVision IAS के अनुसार चारों युग्म पूर्णतः सही सुमेलित हैं।"
+    },
+    {
+      "type": "normal",
+      "question": "Which one of the following statements regarding the Beas and Sutlej rivers is INCORRECT?",
+      "questionHindi": "व्यास और सतलुज नदियों के संबंध में निम्नलिखित में से कौन-सा कथन गलत है?",
+      "options": [
+        "The Beas river flows entirely within the territory of India.",
+        "The Indira Gandhi Canal originates from the Harike Barrage located at the confluence of the Beas and Sutlej.",
+        "The Sutlej originates from Rakas Tal near Mansarovar in Tibet where it is known as Langchen Khambab.",
+        "The Sutlej enters India through the Rohtang Pass on the Indo-China border."
+      ],
+      "optionsHindi": [
+        "व्यास नदी का संपूर्ण प्रवाह भारत में ही होता है।",
+        "इंदिरा गाँधी नहर का उद्भव व्यास और सतलुज के संगम पर स्थित हरिके बैराज से होता है।",
+        "सतलुज तिब्बत में मानसरोवर के निकट राक्षस ताल से निकलती है जहाँ इसे लॉगचेन खंबाब कहा जाता है।",
+        "सतलुज भारत-चीन सीमा पर स्थित रोहतांग दर्रे से भारत में प्रवेश करती है।"
+      ],
+      "answer": 3,
+      "explanation": "D. The Sutlej enters India through the Shipki La pass, NOT the Rohtang Pass. Both Ravi and Beas originate near the Rohtang Pass in Himachal Pradesh.",
+      "explanationHindi": "D. सतलुज भारत में शिपकिला दर्रे (Shipki La) से प्रवेश करती है, न कि रोहतांग दर्रे से। रावी और व्यास दोनों का उद्गम रोहतांग दर्रे के निकट होता है।"
+    },
+    {
+      "type": "normal",
+      "question": "Which of the following correctly represents the sequence of the Panch Prayags along the Alaknanda river from North to South?",
+      "questionHindi": "अलकनंदा नदी के किनारे उत्तर से दक्षिण की ओर 'पंच प्रयाग' का निम्नलिखित में से कौन-सा क्रम सही है?",
+      "options": [
+        "Vishnuprayag → Nandprayag → Karnprayag → Rudraprayag → Devprayag",
+        "Vishnuprayag → Karnprayag → Nandprayag → Rudraprayag → Devprayag",
+        "Devprayag → Rudraprayag → Karnprayag → Nandprayag → Vishnuprayag",
+        "Nandprayag → Vishnuprayag → Rudraprayag → Karnprayag → Devprayag"
+      ],
+      "optionsHindi": [
+        "विष्णुप्रयाग → नंदप्रयाग → कर्णप्रयाग → रुद्रप्रयाग → देवप्रयाग",
+        "विष्णुप्रयाग → कर्णप्रयाग → नंदप्रयाग → रुद्रप्रयाग → देवप्रयाग",
+        "देवप्रयाग → रुद्रप्रयाग → कर्णप्रयाग → नंदप्रयाग → विष्णुप्रयाग",
+        "नंदप्रयाग → विष्णुप्रयाग → रुद्रप्रयाग → कर्णप्रयाग → देवप्रयाग"
+      ],
+      "answer": 0,
+      "explanation": "A. Vishnuprayag (Dhauli + Vishnu Ganga) → Nandprayag (Nandakini) → Karnprayag (Pindar) → Rudraprayag (Mandakini/Kali Ganga) → Devprayag (Bhagirathi, after which it is called Ganga).",
+      "explanationHindi": "A. विष्णुप्रयाग (धौली + विष्णु गंगा) → नंदप्रयाग (नंदाकिनी) → कर्णप्रयाग (पिंडर) → रुद्रप्रयाग (मंदाकिनी/काली गंगा) → देवप्रयाग (भागीरथी; इसके बाद इसे गंगा कहा जाता है)।"
+    },
+    {
+      "type": "table",
+      "question": "Consider the following pairs:\nHow many pairs given above are correctly matched?",
+      "questionHindi": "निम्नलिखित युग्मों पर विचार कीजिए:\nउपर्युक्त में से कितने युग्म सही सुमेलित हैं?",
+      "tableHeaders": [
+        "S.No.",
+        "Tributary of Ganga",
+        "Origin / Glacier"
+      ],
+      "tableHeadersHindi": [
+        "क्र.",
+        "गंगा की सहायक नदी",
+        "उद्गम स्थल / हिमनद"
+      ],
+      "tableRows": [
+        {
+          "en": [
+            "1",
+            "Yamuna",
+            "Yamunotri glacier (Bandarpunch range)"
+          ],
+          "hi": [
+            "1",
+            "यमुना",
+            "यमुनोत्री हिमनद (बंदरपूँछ श्रेणी)"
+          ]
+        },
+        {
+          "en": [
+            "2",
+            "Ghaghara",
+            "Mapchachungo glacier"
+          ],
+          "hi": [
+            "2",
+            "घाघरा",
+            "मापचाचुंगों हिमनद"
+          ]
+        },
+        {
+          "en": [
+            "3",
+            "Sharda (Saryu/Kali)",
+            "Milam glacier (Nepal Himalaya)"
+          ],
+          "hi": [
+            "3",
+            "शारदा (सरयू/काली)",
+            "मिलाम हिमनद (नेपाल हिमालय)"
+          ]
+        },
+        {
+          "en": [
+            "4",
+            "Kosi",
+            "Arun stream north of Mt. Everest (Tibet)"
+          ],
+          "hi": [
+            "4",
+            "कोसी",
+            "तिब्बत में माउंट एवरेस्ट के उत्तर (अरुण धारा)"
+          ]
+        }
+      ],
+      "options": [
+        "Only one",
+        "Only two",
+        "Only three",
+        "All four"
+      ],
+      "optionsHindi": [
+        "केवल एक",
+        "केवल दो",
+        "केवल तीन",
+        "सभी चार"
+      ],
+      "answer": 3,
+      "explanation": "D. All four\n\nAll four origins are accurately matched with NCERT Class 11 (p. 22–23) and Vision IAS (p. 105–106).",
+      "explanationHindi": "D. सभी चार\n\nNCERT (पृष्ठ 22–23) और Vision IAS (पृष्ठ 105–106) के अनुसार चारों युग्म पूर्णतः सही सुमेलित हैं।"
+    },
+    {
+      "type": "normal",
+      "question": "With reference to the left-bank and right-bank tributaries of the Ganga river system, consider the following statements:\n\n1. Ramganga is the first major tributary to join the Ganga on its left bank near Kannauj.\n2. Mahananda, originating in the Darjeeling hills, is the last left-bank tributary joining the Ganga in West Bengal.\n3. The Damodar river joins the Ganga directly near Arrah, west of Patna.\n\nWhich of the statements given above are correct?",
+      "questionHindi": "गंगा नदी तंत्र की बाएँ और दाएँ तट की सहायक नदियों के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n\n1. रामगंगा कन्नौज के निकट गंगा के बाएँ तट पर मिलने वाली प्रथम प्रमुख सहायक नदी है।\n2. दार्जिलिंग पहाड़ियों से निकलने वाली महानंदा पश्चिम बंगाल में गंगा के बाएँ तट पर मिलने वाली अंतिम सहायक नदी है।\n3. दामोदर नदी पटना के पश्चिम में आरा के निकट सीधे गंगा नदी में मिलती है।\n\nउपर्युक्त में से कौन-से कथन सही हैं?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "optionsHindi": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3"
+      ],
+      "answer": 0,
+      "explanation": "A. Only 1 and 2\n\nStatement 3 is incorrect: it is the SON river (originating from the Amarkantak plateau) that joins the Ganga directly near Arrah, west of Patna. The Damodar river flows through a rift valley on the eastern margin of the Chotanagpur plateau and joins the Hooghly river near Falta.",
+      "explanationHindi": "A. केवल 1 और 2\n\nकथन 3 गलत है: पटना के पश्चिम में आरा के निकट सीधे गंगा में मिलने वाली नदी सोन (अमरकंटक पठार) है। दामोदर नदी छोटानागपुर पठार के पूर्वी किनारे पर भ्रंश घाटी से होकर बहती हुई फलता के पास हुगली नदी में मिलती है।"
+    },
+    {
+      "type": "normal",
+      "question": "Consider the following statements regarding the Namami Gange Programme:\n\n1. It was approved as a 'Flagship Programme' by the Union Government in June 2014.\n2. Its twin objectives are effective abatement of pollution and conservation/rejuvenation of National River Ganga.\n3. Its main pillars include sewage treatment infrastructure, river-front development, biodiversity, afforestation, and Ganga Gram.\n\nWhich of the statements given above are correct?",
+      "questionHindi": "नमामि गंगे परियोजना के संबंध में निम्नलिखित कथनों पर विचार कीजिए:\n\n1. इसे जून 2014 में केंद्र सरकार द्वारा 'प्रमुख कार्यक्रम' (Flagship Programme) के रूप में अनुमोदित किया गया था।\n2. इसके दो मुख्य उद्देश्य राष्ट्रीय नदी गंगा के प्रदूषण को कम करना तथा उसका संरक्षण व कायाकल्प करना हैं।\n3. इसके मुख्य स्तंभों में सीवेज ट्रीटमेंट व्यवस्था, नदी-किनारे का विकास, जैव विविधता, वनीकरण और गंगा ग्राम शामिल हैं।\n\nउपर्युक्त में से कौन-से कथन सही हैं?",
+      "options": [
+        "1 and 2 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "optionsHindi": [
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3"
+      ],
+      "answer": 3,
+      "explanation": "D. 1, 2 and 3\n\nAll three statements match the NCERT Class 11 'What Do You Know?' box on Namami Gange Programme (p. 22).",
+      "explanationHindi": "D. 1, 2 और 3\n\nतीनों कथन NCERT कक्षा 11 (पृष्ठ 22) के नमामि गंगे परियोजना बॉक्स के अनुसार पूर्णतः सही हैं।"
+    },
+    {
+      "type": "normal",
+      "question": "Arrange the local names of the Brahmaputra river along its course from origin to sea:\n\n1. Siang / Dihang\n2. Jamuna\n3. Tsangpo\n4. Brahmaputra\n\nSelect the correct answer using the code given below.",
+      "questionHindi": "उद्गम से समुद्र तक ब्रह्मपुत्र नदी के स्थानीय नामों को सही क्रम में व्यवस्थित कीजिए:\n\n1. सिशंग / दिशंग (सियांग/दिहांग)\n2. जमुना\n3. सांग्पो\n4. ब्रह्मपुत्र\n\nनीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए।",
+      "options": [
+        "3 - 1 - 4 - 2",
+        "3 - 4 - 1 - 2",
+        "1 - 3 - 4 - 2",
+        "4 - 3 - 1 - 2"
+      ],
+      "optionsHindi": [
+        "3 - 1 - 4 - 2",
+        "3 - 4 - 1 - 2",
+        "1 - 3 - 4 - 2",
+        "4 - 3 - 1 - 2"
+      ],
+      "answer": 0,
+      "explanation": "A. 3 - 1 - 4 - 2\n\nIn Tibet it is called Tsangpo (meaning 'the purifier'). It enters India west of Sadiya in Arunachal Pradesh as Siang/Dihang. After receiving Dibang (Sikang) and Lohit on its left bank, it is known as Brahmaputra in Assam. After entering Bangladesh near Dhubri and joining Teesta, it is called Jamuna.",
+      "explanationHindi": "A. 3 - 1 - 4 - 2\n\nतिब्बत में सांग्पो ('शोधक'), अरुणाचल प्रदेश में सिशंग/दिशंग, बाएँ तट पर दिबांग व लोहित मिलने के बाद असम में ब्रह्मपुत्र, और बांग्लादेश (धुबरी के पास) में तीस्ता मिलने के बाद जमुना कहलाती है।"
+    },
+    {
+      "type": "normal",
+      "question": "Which of the following statements regarding the Indus Waters Treaty (1960) and the Ghaggar river is correct?\n\n1. Under the Indus Waters Treaty (1960) brokered by the World Bank, India received unrestricted rights over the Eastern Rivers — Ravi, Beas, and Sutlej.\n2. The Ghaggar (Saraswati) river is an inland drainage system believed to be an ancient tributary of the Indus.\n\nSelect the correct answer using the code given below.",
+      "questionHindi": "सिंधु जल संधि (1960) और घग्गर नदी के संबंध में निम्नलिखित में से कौन-सा/से कथन सही है/हैं?\n\n1. विश्व बैंक की मध्यस्थता से हुई सिंधु जल संधि (1960) के तहत भारत को पूर्वी नदियों — रावी, व्यास और सतलुज — के जल पर पूर्ण अधिकार प्राप्त हुआ।\n2. घग्गर (सरस्वती) एक आंतरिक अपवाह तंत्र है जिसे सिंधु नदी की प्राचीन सहायक नदी माना जाता है।\n\nनीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए।",
+      "options": [
+        "1 only",
+        "2 only",
+        "Both 1 and 2",
+        "Neither 1 nor 2"
+      ],
+      "optionsHindi": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2 दोनों",
+        "न तो 1, न ही 2"
+      ],
+      "answer": 2,
+      "explanation": "C. Both 1 and 2\n\nUnder the 1960 Indus Waters Treaty, Eastern Rivers (Ravi, Beas, Sutlej) are allocated to India and Western Rivers (Indus, Jhelum, Chenab) to Pakistan with limited non-consumptive use by India. Statement 2 matches Vision IAS (p. 104).",
+      "explanationHindi": "C. 1 और 2 दोनों\n\n1960 की सिंधु जल संधि के तहत पूर्वी नदियाँ (रावी, व्यास, सतलुज) भारत को तथा पश्चिमी नदियाँ (सिंधु, झेलम, चेनाब) पाकिस्तान को आवंटित की गईं। कथन 2 Vision IAS (पृष्ठ 104) के अनुसार पूर्णतः सही है।"
+    }
+  ]
+}

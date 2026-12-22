@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Day 16 Interactive Quiz Player — Bilingual UPSC Test</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #F4F7FA;
+  --card: #FFFFFF;
+  --ink: #101720;
+  --mute: #475569;
+  --line: #CBD5E1;
+  --accent: #14539A;
+  --accent2: #B84714;
+  --ok: #166534;
+  --ok-bg: #DCFCE7;
+  --bad: #991B1B;
+  --bad-bg: #FEE2E2;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  line-height: 1.62;
+  padding: 20px 16px 60px;
+}
+.wrap { max-width: 860px; margin: 0 auto; }
+.topbar {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 12px; margin-bottom: 18px;
+}
+.back-link {
+  text-decoration: none; color: var(--accent); font-weight: 700; font-size: 0.92rem;
+}
+.lang-toggle { display: flex; gap: 6px; }
+.lang-btn {
+  border: 1px solid var(--line); background: #fff; color: var(--ink);
+  padding: 6px 12px; border-radius: 6px; font-weight: 600; cursor: pointer; font-size: 0.85rem;
+}
+.lang-btn.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+
+.switcher { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 16px; }
+.sw-btn {
+  border: 1px solid var(--line); background: #fff; color: var(--ink); padding: 8px 14px;
+  border-radius: 7px; font-weight: 700; cursor: pointer; text-decoration: none; font-size: 0.88rem;
+}
+.sw-btn.active { background: var(--accent2); color: #fff; border-color: var(--accent2); }
+
+.card {
+  background: var(--card); border: 1px solid var(--line); border-radius: 12px;
+  padding: 24px; box-shadow: 0 2px 10px rgba(16,23,32,0.04);
+}
+.quiz-head { border-bottom: 1px solid var(--line); padding-bottom: 14px; margin-bottom: 18px; }
+.quiz-title { font-size: 1.35rem; font-weight: 700; margin: 0 0 6px; color: var(--ink); }
+.quiz-meta { font-size: 0.86rem; color: var(--mute); display: flex; flex-wrap: wrap; gap: 14px; }
+
+.progress-wrap { height: 8px; background: #E2E8F0; border-radius: 99px; overflow: hidden; margin-top: 12px; }
+.progress-bar { height: 100%; background: var(--accent); width: 0%; transition: width 0.25s ease; }
+
+.q-num { font-size: 0.86rem; font-weight: 700; color: var(--accent); margin-bottom: 8px; }
+.q-text { white-space: pre-wrap; font-size: 1.02rem; font-weight: 600; margin-bottom: 12px; }
+.q-text-hi { white-space: pre-wrap; font-size: 1rem; color: #1E293B; background: #F8FAFC; padding: 12px; border-left: 3px solid var(--accent); border-radius: 4px; margin-bottom: 16px; }
+
+table.q-table { width: 100%; border-collapse: collapse; margin: 12px 0 18px; font-size: 0.9rem; }
+table.q-table th, table.q-table td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top; }
+table.q-table th { background: #EDF3F8; font-weight: 700; }
+
+.options { display: flex; flex-direction: column; gap: 10px; margin-top: 12px; }
+.opt-btn {
+  text-align: left; padding: 13px 16px; border: 1.5px solid var(--line);
+  background: #fff; border-radius: 9px; cursor: pointer; font-family: inherit;
+  font-size: 0.96rem; color: var(--ink); transition: all 0.15s ease;
+}
+.opt-btn:hover:not(:disabled) { border-color: var(--accent); background: #F0F6FC; }
+.opt-btn.correct { border-color: var(--ok); background: var(--ok-bg); color: var(--ok); font-weight: 700; }
+.opt-btn.wrong { border-color: var(--bad); background: var(--bad-bg); color: var(--bad); font-weight: 700; }
+.opt-sub { display: block; font-size: 0.9rem; color: #334155; font-weight: 400; margin-top: 3px; }
+
+.exp-box {
+  margin-top: 18px; padding: 16px; border-radius: 9px; background: #F8FAFC;
+  border-left: 4px solid var(--ok); display: none; white-space: pre-wrap; font-size: 0.93rem;
+}
+.exp-box.wrong-exp { border-left-color: var(--bad); }
+.exp-title { font-weight: 700; margin-bottom: 6px; }
+
+.nav-row {
+  display: flex; justify-content: space-between; align-items: center;
+  margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--line); gap: 10px; flex-wrap: wrap;
+}
+.btn {
+  padding: 10px 18px; border-radius: 7px; border: 1px solid var(--line);
+  background: #fff; color: var(--ink); font-weight: 700; cursor: pointer; font-size: 0.92rem;
+}
+.btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+.btn:disabled { opacity: 0.45; cursor: not-allowed; }
+
+.q-grid { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 16px; }
+.dot-btn {
+  width: 34px; height: 34px; border-radius: 6px; border: 1px solid var(--line);
+  background: #fff; font-weight: 700; cursor: pointer; font-size: 0.85rem;
+}
+.dot-btn.curr { border: 2px solid var(--accent); }
+.dot-btn.done-ok { background: var(--ok-bg); border-color: var(--ok); color: var(--ok); }
+.dot-btn.done-bad { background: var(--bad-bg); border-color: var(--bad); color: var(--bad); }
+
+.fallback-box {
+  display: none; background: #FFF7ED; border: 1px solid #FDBA74; padding: 18px;
+  border-radius: 9px; margin-top: 14px; font-size: 0.92rem;
+}
+.summary-box { text-align: center; padding: 28px 10px; }
+.score-big { font-size: 2.5rem; font-weight: 700; color: var(--accent); margin: 10px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="topbar">
+    <a class="back-link" href="index.html">← Notes पर वापस जाएँ</a>
+    <div class="lang-toggle">
+      <button class="lang-btn active" onclick="setLang('both', this)">Both</button>
+      <button class="lang-btn" onclick="setLang('hi', this)">हिन्दी</button>
+      <button class="lang-btn" onclick="setLang('en', this)">English</button>
+    </div>
+  </div>
+
+  <div class="switcher">
+    <a class="sw-btn" id="sw-pyq" href="quiz.html?file=quizzes/day16_pyq_test.json">PYQ Test (20 Real PYQs)</a>
+    <a class="sw-btn" id="sw-prac" href="quiz.html?file=quizzes/day16_practice_quiz.json">Practice Quiz (12 MCQs)</a>
+  </div>
+
+  <div class="card">
+    <div id="quiz-loading">Loading quiz JSON...</div>
+    <div id="fallback-box" class="fallback-box">
+      <strong>Local file note:</strong> Agar browser <code>file://</code> mode mein JSON fetch block kar raha hai, to ya to is folder ko <strong>GitHub Pages</strong> par upload karein ya neeche se <code>quizzes/*.json</code> file select karein:
+      <br><br>
+      <input type="file" id="jsonFilePicker" accept=".json">
+    </div>
+
+    <div id="quiz-ui" style="display:none;">
+      <div class="quiz-head">
+        <h1 class="quiz-title" id="q-title"></h1>
+        <div class="quiz-meta">
+          <span id="q-source"></span>
+          <span id="q-score">Score: 0 / 0</span>
+        </div>
+        <div class="progress-wrap"><div class="progress-bar" id="prog-bar"></div></div>
+      </div>
+
+      <div id="q-area"></div>
+
+      <div class="nav-row">
+        <button class="btn" id="prev-btn" onclick="move(-1)">← Previous</button>
+        <span id="status-txt" style="font-size:0.86rem;color:#475569;"></span>
+        <button class="btn primary" id="next-btn" onclick="move(1)">Next →</button>
+      </div>
+
+      <div class="q-grid" id="q-grid"></div>
+    </div>
+
+    <div id="summary-ui" class="summary-box" style="display:none;">
+      <h2>Quiz Complete!</h2>
+      <div class="score-big" id="final-score"></div>
+      <p id="final-pct" style="color:#475569;"></p>
+      <button class="btn primary" onclick="restartQuiz()">↻ Retry Quiz</button>
+      <a class="btn" href="index.html" style="text-decoration:none;margin-left:8px;">← Notes</a>
+    </div>
+  </div>
+</div>
+
+<script>
+const params = new URLSearchParams(window.location.search);
+const quizFile = params.get('file') || 'quizzes/day16_pyq_test.json';
+let quizData = null, idx = 0, answers = {}, lang = 'both';
+
+if (quizFile.includes('practice')) document.getElementById('sw-prac').classList.add('active');
+else document.getElementById('sw-pyq').classList.add('active');
+
+function setLang(mode, el) {
+  lang = mode;
+  document.querySelectorAll('.lang-btn').forEach(b => b.classList.remove('active'));
+  el.classList.add('active');
+  if (quizData) renderQ();
+}
+
+function initQuiz(data) {
+  quizData = data;
+  idx = 0;
+  answers = {};
+  document.getElementById('quiz-loading').style.display = 'none';
+  document.getElementById('fallback-box').style.display = 'none';
+  document.getElementById('summary-ui').style.display = 'none';
+  document.getElementById('quiz-ui').style.display = 'block';
+  document.getElementById('q-title').textContent = data.title;
+  document.getElementById('q-source').textContent = `${data.subject} · ${data.source} · ${data.questions.length} Qs`;
+  renderQ();
+}
+
+function renderQ() {
+  const qs = quizData.questions;
+  const q = qs[idx];
+  const area = document.getElementById('q-area');
+  const chosen = answers[idx];
+  const isDone = chosen !== undefined;
+
+  let html = `<div class="q-num">Question ${idx + 1} of ${qs.length}</div>`;
+  if (lang === 'en' || lang === 'both') html += `<div class="q-text">${esc(q.question || '')}</div>`;
+  if ((lang === 'hi' || lang === 'both') && q.questionHindi) html += `<div class="q-text-hi">${esc(q.questionHindi)}</div>`;
+
+  // Table support
+  if (q.type === 'table' && q.tableRows && q.tableRows.length) {
+    const headers = (lang === 'hi' && q.tableHeadersHindi) ? q.tableHeadersHindi : (q.tableHeaders || []);
+    html += `<table class="q-table"><thead><tr>${headers.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead><tbody>`;
+    q.tableRows.forEach(row => {
+      const cellsEn = row.en || [];
+      const cellsHi = row.hi || [];
+      const cells = lang === 'hi' ? cellsHi : (lang === 'en' ? cellsEn : cellsEn.map((c, i) => cellsHi[i] && cellsHi[i] !== c ? `${c}<br><span style="color:#334155;font-size:0.86rem;">${cellsHi[i]}</span>` : c));
+      html += `<tr>${cells.map(c => `<td>${c}</td>`).join('')}</tr>`;
+    });
+    html += `</tbody></table>`;
+  }
+
+  // Options
+  const letters = ['A', 'B', 'C', 'D'];
+  html += `<div class="options">`;
+  q.options.forEach((opt, i) => {
+    const optHi = (q.optionsHindi && q.optionsHindi[i]) ? q.optionsHindi[i] : '';
+    let cls = 'opt-btn';
+    if (isDone) {
+      if (i === q.answer) cls += ' correct';
+      else if (i === chosen) cls += ' wrong';
+    }
+    let body = '';
+    if (lang === 'hi') body = `<strong>${letters[i]}.</strong> ${esc(optHi || opt)}`;
+    else if (lang === 'en') body = `<strong>${letters[i]}.</strong> ${esc(opt)}`;
+    else body = `<strong>${letters[i]}.</strong> ${esc(opt)}${optHi ? `<span class="opt-sub">${esc(optHi)}</span>` : ''}`;
+    html += `<button class="${cls}" ${isDone ? 'disabled' : ''} onclick="pick(${i})">${body}</button>`;
+  });
+  html += `</div>`;
+
+  // Explanation
+  if (isDone) {
+    const ok = chosen === q.answer;
+    const expText = lang === 'hi' ? (q.explanationHindi || q.explanation) : (lang === 'en' ? q.explanation : `${q.explanation}\n\n---\n${q.explanationHindi || ''}`);
+    html += `<div class="exp-box ${ok ? '' : 'wrong-exp'}" style="display:block;">
+      <div class="exp-title">${ok ? '✅ सही उत्तर (Correct!)' : '❌ गलत उत्तर (Incorrect)'}</div>${esc(expText)}
+    </div>`;
+  }
+
+  area.innerHTML = html;
+
+  // Progress & Score
+  const answeredCount = Object.keys(answers).length;
+  const correctCount = Object.entries(answers).filter(([k, v]) => qs[k].answer === v).length;
+  document.getElementById('q-score').textContent = `Score: ${correctCount} / ${answeredCount} (${qs.length} total)`;
+  document.getElementById('prog-bar').style.width = `${(answeredCount / qs.length) * 100}%`;
+  document.getElementById('prev-btn').disabled = idx === 0;
+  document.getElementById('next-btn').textContent = idx === qs.length - 1 ? 'Finish ✓' : 'Next →';
+  document.getElementById('status-txt').textContent = `${answeredCount} / ${qs.length} attempted`;
+
+  // Nav grid
+  const grid = document.getElementById('q-grid');
+  grid.innerHTML = qs.map((_, i) => {
+    let c = 'dot-btn';
+    if (i === idx) c += ' curr';
+    if (answers[i] !== undefined) c += (answers[i] === qs[i].answer ? ' done-ok' : ' done-bad');
+    return `<button class="${c}" onclick="jump(${i})">${i + 1}</button>`;
+  }).join('');
+}
+
+function pick(i) { answers[idx] = i; renderQ(); }
+function jump(i) { idx = i; renderQ(); }
+function move(d) {
+  if (idx + d >= quizData.questions.length) { showSummary(); return; }
+  idx = Math.max(0, Math.min(quizData.questions.length - 1, idx + d));
+  renderQ();
+}
+function showSummary() {
+  const qs = quizData.questions;
+  const ok = Object.entries(answers).filter(([k, v]) => qs[k].answer === v).length;
+  document.getElementById('quiz-ui').style.display = 'none';
+  document.getElementById('summary-ui').style.display = 'block';
+  document.getElementById('final-score').textContent = `${ok} / ${qs.length}`;
+  document.getElementById('final-pct').textContent = `Accuracy: ${Math.round((ok / qs.length) * 100)}%`;
+}
+function restartQuiz() { initQuiz(quizData); }
+function esc(s) { return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
+fetch(quizFile)
+  .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+  .then(initQuiz)
+  .catch(() => {
+    document.getElementById('quiz-loading').style.display = 'none';
+    document.getElementById('fallback-box').style.display = 'block';
+  });
+
+document.getElementById('jsonFilePicker').addEventListener('change', e => {
+  const f = e.target.files[0];
+  if (!f) return;
+  const r = new FileReader();
+  r.onload = () => initQuiz(JSON.parse(r.result));
+  r.readAsText(f);
+});
+</script>
+</body>
+</html>

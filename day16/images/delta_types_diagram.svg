@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 245" width="840" height="245">
+  <rect width="840" height="245" fill="#FFFFFF"/>
+  <text x="420" y="28" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="18" font-weight="700" fill="#101720">डेल्टा के 4 प्रमुख प्रकार (Vision IAS, पृष्ठ 101)</text>
+
+  <!-- 1. Arcuate -->
+  <g transform="translate(20, 48)">
+    <rect x="0" y="0" width="185" height="175" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <!-- Sea -->
+    <path d="M 0 120 Q 92 70 185 120 L 185 140 L 0 140 Z" fill="#BAE6FD"/>
+    <!-- Fan Delta -->
+    <path d="M 92 22 L 92 60 Q 45 90 25 114 Q 92 92 160 114 Q 140 90 92 60" fill="#86EFAC" stroke="#166550" stroke-width="1.5"/>
+    <!-- Distributaries -->
+    <path d="M 92 15 L 92 60 M 92 60 Q 65 82 42 108 M 92 60 L 92 102 M 92 60 Q 120 82 142 108" stroke="#14539A" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <text x="92" y="138" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="13.5" font-weight="700" fill="#0C3A6E">1. चापाकार (Arcuate)</text>
+    <text x="92" y="156" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="11.5" fill="#334155">गंगा, सिंधु, नील, राइन,</text>
+    <text x="92" y="170" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="11" fill="#475569">ह्वांगहो, डेन्यूब, मीकांग</text>
+  </g>
+
+  <!-- 2. Bird-foot -->
+  <g transform="translate(225, 48)">
+    <rect x="0" y="0" width="185" height="175" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <rect x="0" y="75" width="185" height="48" fill="#BAE6FD"/>
+    <!-- River fingers -->
+    <path d="M 92 18 L 92 108 M 92 60 L 42 100 M 92 65 L 68 112 M 92 65 L 118 112 M 92 60 L 145 98" stroke="#86EFAC" stroke-width="9" fill="none" stroke-linecap="round"/>
+    <path d="M 92 18 L 92 108 M 92 60 L 42 100 M 92 65 L 68 112 M 92 65 L 118 112 M 92 60 L 145 98" stroke="#14539A" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <text x="92" y="138" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="13.5" font-weight="700" fill="#0F4738">2. पंजाकार (Bird-foot)</text>
+    <text x="92" y="156" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="11.5" fill="#334155">बारीक जलोढ़ से जमाव</text>
+    <text x="92" y="170" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="11" fill="#475569">उदाहरण: मिसीसिपी नदी</text>
+  </g>
+
+  <!-- 3. Estuarine -->
+  <g transform="translate(430, 48)">
+    <rect x="0" y="0" width="185" height="175" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <rect x="0" y="96" width="185" height="27" fill="#BAE6FD"/>
+    <path d="M 78 18 L 62 96 L 122 96 L 106 18 Z" fill="#BAE6FD"/>
+    <path d="M 85 18 L 78 96 M 99 18 L 106 96" stroke="#166550" stroke-width="2" fill="none"/>
+    <ellipse cx="92" cy="58" rx="6" ry="18" fill="#86EFAC"/>
+    <ellipse cx="83" cy="84" rx="5" ry="10" fill="#86EFAC"/>
+    <text x="92" y="138" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="13.5" font-weight="700" fill="#7E2E0B">3. ज्वारनदमुखीय</text>
+    <text x="92" y="156" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="11.5" fill="#334155">नर्मदा, ताप्ती, सीन,</text>
+    <text x="92" y="170" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="11" fill="#475569">अमेज़न, ओब नदी</text>
+  </g>
+
+  <!-- 4. Cuspate -->
+  <g transform="translate(635, 48)">
+    <rect x="0" y="0" width="185" height="175" rx="8" fill="#F1F5F9" stroke="#CBD5E1"/>
+    <rect x="0" y="65" width="185" height="58" fill="#BAE6FD"/>
+    <path d="M 35 65 Q 78 72 92 110 Q 106 72 150 65 Z" fill="#86EFAC" stroke="#166550" stroke-width="1.5"/>
+    <path d="M 92 18 L 92 106" stroke="#14539A" stroke-width="4" stroke-linecap="round"/>
+    <path d="M 15 102 Q 45 92 65 108 M 120 108 Q 140 92 170 102" stroke="#0284C7" stroke-width="2" fill="none" stroke-dasharray="4,3"/>
+    <text x="92" y="138" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="13.5" font-weight="700" fill="#0C3A6E">4. दंताकार (Cuspate)</text>
+    <text x="92" y="156" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="11.5" fill="#334155">लहरों से वक्राकार जमाव</text>
+    <text x="92" y="170" text-anchor="middle" font-family="Noto Sans Devanagari, sans-serif" font-size="11" fill="#475569">उदाहरण: टाइबर नदी</text>
+  </g>
+</svg>

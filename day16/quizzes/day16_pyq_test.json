@@ -1,0 +1,410 @@
+{
+  "id": "Day16_Drainage_I_PYQ_1995_2026",
+  "title": "Day 16 PYQ Test: हिमालयी अपवाह तंत्र (सिंधु, गंगा, ब्रह्मपुत्र)",
+  "subject": "Geography",
+  "source": "UPSC Prelims PYQs (1995-2026)",
+  "plan": "free",
+  "schedule": "22 December 2026, 09:00 PM",
+  "questions": [
+    {
+      "type": "normal",
+      "question": "[UPSC Prelims 2026]\nConsider the following assertion :\nIn the Pleistocene period either the Yamuna once flowed into the Indus, or the Sutlej flowed into the Yamuna and one major tributary of either had shifted from the Ganga to the Indus or vice versa.\nWhich of the following is/are the basis of the above assertion ?\n1. The Nadi-Sukta of the Rigveda\n2. The explorations of the Sutlej and the Yamuna by Robert Bruce Foote\n3. The presence of the same species of dolphins in both the Indus and the Ganga river systems\nSelect the answer using the code given below :",
+      "questionHindi": "[UPSC Prelims 2026]\nनिम्नलिखित अभिकथन पर विचार कीजिए :\nअत्यंत नूतन (प्लीस्टोसीन) काल में या तो यमुना, कभी सिन्धु में प्रवाहित होती थी, या फिर सतलुज, यमुना में प्रवाहित होती थी तथा इनमें से किसी एक की प्रमुख सहायक नदी या तो गंगा से सिन्धु में अथवा इसके विपरीत, स्थानांतरित हुई थी।\nनिम्नलिखित में से कौन-सा/कौन-से, उपर्युक्त अभिकथन का/के आधार है/हैं ?\n1. ऋग्वेद का नदी-सूक्त\n2. रॉबर्ट ब्रूस फुट द्वारा किए गए सतलुज और यमुना के अन्वेषण\n3. सिन्धु और गंगा, दोनों नदी प्रणालियों में डॉलफिनों की समान प्रजातियों की उपस्थिति\nनीचे दिए गए कूट का प्रयोग कर उत्तर चुनिए :",
+      "options": [
+        "1 only",
+        "2 only",
+        "1 and 2",
+        "3"
+      ],
+      "optionsHindi": [
+        "केवल 1",
+        "केवल 2",
+        "1 और 2",
+        "3"
+      ],
+      "answer": 3,
+      "explanation": "Correct Option: (d) 3.\n✔️ The biological evidence for historical river capture between the Indus and Ganga systems in the Pleistocene is the shared presence of closely related freshwater river dolphins (Platanista gangetica / P. minor) in both systems.\n❌ 1 & 2. Rigveda's Nadi-Sukta is a literary hymn, and Robert Bruce Foote was a prehistoric archaeologist in South India, not an explorer of Pleistocene Sutlej-Yamuna capture.",
+      "explanationHindi": "सही उत्तर: (d) 3।\n✔️ सिन्धु और गंगा दोनों नदी प्रणालियों में डॉलफिनों की समान/निकट संबंधी प्रजातियों की उपस्थिति इस भूवैज्ञानिक तथ्य का प्रमुख आधार है कि प्लीस्टोसीन काल में इन नदी प्रणालियों के बीच जल-प्रवाह का स्थानांतरण (River Capture) हुआ था।"
+    },
+    {
+      "type": "normal",
+      "question": "[UPSC Prelims 2026]\nWhich of the following pairs of ancient and modern names of rivers is/are correctly matched ?\n1. Vitasta : Chenab\n2. Asikni : Jhelum\n3. Parushni : Ravi\n4. Yavyavati : Beas\nSelect the answer using the code given below :",
+      "questionHindi": "[UPSC Prelims 2026]\nनिम्नलिखित नदियों के प्राचीन और आधुनिक नामों के युग्मों में से कौन-सा/कौन-से सही सुमेलित है/हैं ?\n1. वितस्ता : चिनाब\n2. असिक्नी : झेलम\n3. परुष्णी : रावी\n4. यव्यावती : ब्यास\nनीचे दिए गए कूट का प्रयोग कर उत्तर चुनिए :",
+      "options": [
+        "1 and 2",
+        "3 and 4",
+        "3 only",
+        "4 only"
+      ],
+      "optionsHindi": [
+        "1 और 2",
+        "3 और 4",
+        "केवल 3",
+        "केवल 4"
+      ],
+      "answer": 2,
+      "explanation": "Correct Option: (c) 3 only.\n❌ 1. Vitasta = Jhelum (not Chenab).\n❌ 2. Asikni = Chenab (not Jhelum).\n✔️ 3. Parushni = Ravi.\n❌ 4. Beas = Vipasha (Yavyavati is identified with Zhob/Ravi tributary).",
+      "explanationHindi": "सही उत्तर: (c) केवल 3।\n✔️ 3. परुष्णी = रावी सही सुमेलित है।\n❌ 1. वितस्ता = झेलम, ❌ 2. असिक्नी = चिनाब, ❌ 4. ब्यास = विपाशा।"
+    },
+    {
+      "type": "normal",
+      "question": "[UPSC Prelims 2026]\nIdentify the river of the Indian sub-continent on the basis of the following information :\n1. It has an antecedent drainage system.\n2. It flows through three countries.\n3. It originates in the Tibetan Plateau and is an important river for irrigation.\n4. It does not form distributaries.\nSelect the answer from the following :",
+      "questionHindi": "[UPSC Prelims 2026]\nनिम्नलिखित सूचना के आधार पर भारतीय उप-महाद्वीप की नदी को पहचानिए :\n1. इसका एक पूर्ववर्ती अपवाह तंत्र है।\n2. यह तीन देशों में से होकर बहती है।\n3. इसका उद्गम तिब्बत के पठार में होता है और यह सिंचाई के लिए महत्त्वपूर्ण नदी है।\n4. इसकी कोई वितरिका नहीं है।\nनिम्नलिखित में से उत्तर चुनिए :",
+      "options": [
+        "Brahmaputra",
+        "Indus",
+        "Sutlej",
+        "Teesta"
+      ],
+      "optionsHindi": [
+        "ब्रह्मपुत्र",
+        "सिंधु",
+        "सतलुज",
+        "तीस्ता"
+      ],
+      "answer": 2,
+      "explanation": "Correct Option: (c) Sutlej.\n✔️ Sutlej is an antecedent river originating near Rakshastal (Tibetan Plateau), flows through China (Tibet), India, and Pakistan, is vital for irrigation (Bhakra-Nangal, Indira Gandhi Canal), and joins the Chenab/Panjnad without forming a delta/distributaries (unlike Brahmaputra and Indus).",
+      "explanationHindi": "सही उत्तर: (c) सतलुज।\n✔️ सतलुज एक पूर्ववर्ती (Antecedent) नदी है जो तिब्बत (राक्षसताल) से निकलकर चीन, भारत और पाकिस्तान (तीन देशों) में बहती है, सिंचाई के लिए अत्यंत महत्वपूर्ण है, और इसकी कोई वितरिका (Distributary) नहीं है।"
+    },
+    {
+      "type": "normal",
+      "question": "[UPSC Prelims 2024]\nWith reference to the Himalayan rivers joining the Ganga downstream of Prayagraj from West to East, which one of the following sequences is correct ?",
+      "questionHindi": "[UPSC Prelims 2024]\nपश्चिम से पूर्व की ओर प्रयागराज के अनुप्रवाह में गंगा में मिलने वाली हिमालय की नदियों के संदर्भ में, निम्नलिखित में से कौन-सा अनुक्रम सही है ?",
+      "options": [
+        "Ghaghara – Gomati – Gandak – Kosi",
+        "Gomati – Ghaghara – Gandak – Kosi",
+        "Ghaghara – Gomati – Kosi – Gandak",
+        "Gomati – Ghaghara – Kosi – Gandak"
+      ],
+      "optionsHindi": [
+        "घाघरा – गोमती – गंडक – कोसी",
+        "गोमती – घाघरा – गंडक – कोसी",
+        "घाघरा – गोमती – कोसी – गंडक",
+        "गोमती – घाघरा – कोसी – गंडक"
+      ],
+      "answer": 1,
+      "explanation": "Correct Option: (b) Gomati – Ghaghara – Gandak – Kosi.\n✔️ Moving West to East downstream of Prayagraj, the major left-bank tributaries join the Ganga in this order: Gomati (near Saidpur/Ghazipur, UP) → Ghaghara (near Chhapra, Bihar) → Gandak (near Hajipur/Patna, Bihar) → Kosi (near Kursela/Katihar, Bihar).\n❌ Sequences placing Ghaghara before Gomati or Kosi before Gandak are geographically reversed.",
+      "explanationHindi": "सही उत्तर: (b) गोमती – घाघरा – गंडक – कोसी।\n✔️ प्रयागराज से पूर्व की ओर बढ़ने पर गंगा की प्रमुख बाएँ तट की सहायक नदियाँ पश्चिम से पूर्व क्रम में हैं: गोमती (गाज़ीपुर के पास) → घाघरा (छपरा के पास) → गंडक (हाजीपुर/पटना के पास) → कोसी (कटिहार के पास)।"
+    },
+    {
+      "type": "normal",
+      "question": "[UPSC Prelims 2023]\nConsider the following statements :\n1. Jhelum River passes through Wular Lake.\n2. Krishna River directly feeds Kolleru Lake.\n3. Meandering of Gandak River formed Kanwar Lake.\n\nHow many of the statements given above are correct?",
+      "questionHindi": "[UPSC Prelims 2023]\nनिम्नलिखित कथनों पर विचार कीजिए :\n1. झेलम नदी, वुलर झील से होकर जाती है।\n2. कृष्णा नदी सीधे कोल्लेरू झील का भरण करती है।\n3. गंडक नदी के विसर्पण से काँवर झील निर्मित हुई है।\n\nउपर्युक्त में से कितने कथन सही हैं?",
+      "options": [
+        "Only one",
+        "Only two",
+        "All three",
+        "None"
+      ],
+      "optionsHindi": [
+        "केवल एक",
+        "केवल दो",
+        "सभी तीन",
+        "कोई भी नहीं"
+      ],
+      "answer": 0,
+      "explanation": "A. Only one\n\n✔️ Statement 1 is correct: The Jhelum River flows into and out of Wular Lake in Jammu & Kashmir.\n❌ Statement 2 is incorrect (official UPSC key: A): Kolleru Lake (Andhra Pradesh) is fed by seasonal streams Budameru and Tammileru, situated between the Krishna and Godavari deltas (not directly fed by Krishna River).\n❌ Statement 3 is incorrect: Kanwar (Kabar) Lake in Bihar is an oxbow lake formed by the meandering of the Burhi Gandak River (not the Gandak River).",
+      "explanationHindi": "A. केवल एक\n\n✔️ कथन 1 सही है: झेलम नदी जम्मू-कश्मीर की वुलर झील से होकर प्रवाहित होती है।\n❌ कथन 2 गलत है: कोल्लेरू झील कृष्णा और गोदावरी डेल्टा के बीच स्थित है और बुदामेरु व तम्मिलेरु नदियों से भरण पाती है (आधिकारिक UPSC उत्तर: A)।\n❌ कथन 3 गलत है: काँवर झील (बिहार) बूढ़ी गंडक नदी के विसर्पण से बनी गोखुर झील है, न कि गंडक नदी से।"
+    },
+    {
+      "type": "normal",
+      "question": "[UPSC Prelims 2022]\nConsider the following pairs :\nReservoirs — States\n1. Ghataprabha — Telangana\n2. Gandhi Sagar — Madhya Pradesh\n3. Indira Sagar — Andhra Pradesh\n4. Maithon — Chhattisgarh\n\nHow many pairs given above are not correctly matched ?",
+      "questionHindi": "[UPSC Prelims 2022]\nनिम्नलिखित युग्मों पर विचार कीजिए :\nजलाशय — राज्य\n1. घाटप्रभा — तेलंगाना\n2. गांधी सागर — मध्य प्रदेश\n3. इंदिरा सागर — आंध्र प्रदेश\n4. मैथोन — छत्तीसगढ़\n\nउपर्युक्त में से कितने युग्म सही सुमेलित नहीं हैं ?",
+      "options": [
+        "Only one pair",
+        "Only two pairs",
+        "Only three pairs",
+        "All four pairs"
+      ],
+      "optionsHindi": [
+        "केवल एक युग्म",
+        "केवल दो युग्म",
+        "केवल तीन युग्म",
+        "सभी चारों युग्म"
+      ],
+      "answer": 2,
+      "explanation": "C. Only three pairs\n\n❌ Pair 1 is NOT correct: Ghataprabha is in Karnataka (not Telangana).\n✔️ Pair 2 is correct: Gandhi Sagar is in Madhya Pradesh.\n❌ Pair 3 is NOT correct: Indira Sagar is in Madhya Pradesh (not Andhra Pradesh).\n❌ Pair 4 is NOT correct: Maithon is in Jharkhand (not Chhattisgarh).\nThus, 3 pairs are NOT correctly matched.",
+      "explanationHindi": "C. केवल तीन युग्म\n\n✔️ केवल युग्म 2 (गांधी सागर - मध्य प्रदेश) सही है।\n❌ घाटप्रभा (कर्नाटक), इंदिरा सागर (मध्य प्रदेश) और मैथोन (झारखंड)—ये तीन युग्म सही सुमेलित नहीं हैं।"
+    },
+    {
+      "type": "normal",
+      "question": "[UPSC Prelims 2021]\nWith reference to the Indus river system, of the following four rivers, three of them pour into one of them which joins the Indus direct. Among the following, which one is such river that joins the Indus direct?",
+      "questionHindi": "[UPSC Prelims 2021]\nसिंधु नदी प्रणाली के संदर्भ में, निम्नलिखित चार नदियों में से तीन नदियाँ इनमें से किसी एक नदी में मिलती हैं जो सीधे सिंधु नदी से मिलती है। निम्नलिखित में से वह नदी कौन-सी है, जो सिंधु नदी से सीधे मिलती है?",
+      "options": [
+        "Chenab",
+        "Jhelum",
+        "Ravi",
+        "Sutlej"
+      ],
+      "optionsHindi": [
+        "चेनाब",
+        "झेलम",
+        "रावी",
+        "सतलुज"
+      ],
+      "answer": 3,
+      "explanation": "D. Sutlej\n\n✔️ Option D is correct: In the Panjnad system, Jhelum and Ravi join the Chenab, and Chenab joins the Sutlej (forming the Panjnad), which then joins the Indus directly near Mithankot in Pakistan (official UPSC key: D).",
+      "explanationHindi": "D. सतलुज\n\n✔️ विकल्प D सही है: झेलम और रावी चेनाब में मिलती हैं, और चेनाब सतलुज में मिलती है (पंजनद), जो आगे पाकिस्तान के मिठानकोट के पास सीधे सिंधु नदी में मिलती है (आधिकारिक UPSC उत्तर: D)।"
+    },
+    {
+      "type": "normal",
+      "question": "[UPSC Prelims 2019]\nConsider the following pairs :\nGlacier — River\n1. Bandarpunch : Yamuna\n2. Bara Shigri : Chenab\n3. Milam : Mandakini\n4. Siachen : Nubra\n5. Zemu : Manas\n\nWhich of the pairs given above are correctly matched?",
+      "questionHindi": "[UPSC Prelims 2019]\nनिम्नलिखित युग्मों पर विचार कीजिए :\nहिमनद — नदी\n1. बंदरपूँछ : यमुना\n2. बारा शिग्री : चेनाब\n3. मिलाम : मंदाकिनी\n4. सियाचिन : नुब्रा\n5. जेमू : मानस\n\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?",
+      "options": [
+        "1, 2 and 4",
+        "1, 3 and 4",
+        "2 and 5",
+        "3 and 5"
+      ],
+      "optionsHindi": [
+        "1, 2 और 4",
+        "1, 3 और 4",
+        "2 और 5",
+        "3 और 5"
+      ],
+      "answer": 0,
+      "explanation": "A. 1, 2 and 4\n\n✔️ Pair 1 is correct: Yamunotri/Bandarpunch glacier feeds the Yamuna River.\n✔️ Pair 2 is correct: Bara Shigri glacier (Himachal Pradesh) feeds the Chandra/Chenab River.\n❌ Pair 3 is incorrect: Milam glacier feeds the Gori Ganga (Sharda/Kali), not Mandakini (which originates from Chorabari glacier).\n✔️ Pair 4 is correct: Siachen glacier feeds the Nubra River.\n❌ Pair 5 is incorrect: Zemu glacier (Sikkim) feeds the Teesta River, not Manas.",
+      "explanationHindi": "A. 1, 2 और 4\n\n✔️ युग्म 1 (बंदरपूँछ - यमुना), 2 (बारा शिग्री - चेनाब) और 4 (सियाचिन - नुब्रा) सही सुमेलित हैं।\n❌ मिलाम हिमनद से गोरीगंगा नदी निकलती है (मंदाकिनी चौराबाड़ी हिमनद से) और जेमू हिमनद से तीस्ता नदी निकलती है (मानस नहीं)।"
+    },
+    {
+      "type": "normal",
+      "question": "[UPSC Prelims 2017]\nWith reference to river Teesta, consider the following statements :\n1. The source of river Teesta is the same as that of Brahmaputra but it flows through Sikkim.\n2. River Rangeet originates in Sikkim and it is a tributary of river Teesta.\n3. River Teesta flows into Bay of Bengal on the border of India and Bangladesh.\nWhich of the statements given above is/are correct?",
+      "questionHindi": "[UPSC Prelims 2017]\nतीस्ता नदी के सन्दर्भ में, निम्नलिखित कथनों पर विचार कीजिए :\n1. तीस्ता नदी का उद्गम वही है जो ब्रह्मपुत्र का है लेकिन यह सिक्किम से होकर बहती है।\n2. रंगीत नदी की उत्पत्ति सिक्किम में होती है और यह तीस्ता नदी की एक सहायक नदी है।\n3. तीस्ता नदी, भारत एवं बांग्लादेश की सीमा पर बंगाल की खाड़ी में जा मिलती है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?",
+      "options": [
+        "1 and 3 only",
+        "2 only",
+        "2 and 3 only",
+        "1, 2 and 3"
+      ],
+      "optionsHindi": [
+        "केवल 1 और 3",
+        "केवल 2",
+        "केवल 2 और 3",
+        "1, 2 और 3"
+      ],
+      "answer": 1,
+      "explanation": "B. 2 only\n\n❌ Statement 1 is incorrect: The Teesta originates from Tso Lhamo / Pahunri glacier in North Sikkim, whereas the Brahmaputra (Yarlung Tsangpo) originates from the Chemayungdung / Angsi glacier in Tibet.\n✔️ Statement 2 is correct: The Rangeet (Rangit) river originates in West Sikkim and is the largest tributary of the Teesta river.\n❌ Statement 3 is incorrect: The Teesta does NOT flow directly into the Bay of Bengal; it flows into Bangladesh and joins the Jamuna (Brahmaputra) river.",
+      "explanationHindi": "B. केवल 2\n\n❌ कथन 1 गलत है: तीस्ता नदी सिक्किम (त्सो ल्हामो झील/पाहुनरी ग्लेशियर) से निकलती है, जबकि ब्रह्मपुत्र तिब्बत के चेमायुंगडुंग ग्लेशियर से निकलती है।\n✔️ कथन 2 सही है: रंगीत नदी सिक्किम से निकलती है और तीस्ता नदी की प्रमुख सहायक नदी है।\n❌ कथन 3 गलत है: तीस्ता सीधे बंगाल की खाड़ी में नहीं गिरती, बल्कि बांग्लादेश में ब्रह्मपुत्र (जमुना) नदी में मिल जाती है।"
+    },
+    {
+      "type": "normal",
+      "question": "[UPSC Prelims 2016]\nWhich of the following is/are tributary/tributaries of Brahmaputra?\n1. Dibang\n2. Kameng\n3. Lohit\nSelect the correct answer using the code given below.",
+      "questionHindi": "[UPSC Prelims 2016]\nनिम्नलिखित में से कौन-सी, ब्रह्मपुत्र की सहायक नदी है/नदियाँ हैं?\n1. दिबांग\n2. कमेंग\n3. लोहित\nनीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए।",
+      "options": [
+        "1 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "optionsHindi": [
+        "केवल 1",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3"
+      ],
+      "answer": 3,
+      "explanation": "D. 1, 2 and 3\n\n✔️ Statements 1, 2, and 3 are all correct: Dibang, Kameng, and Lohit (along with Subansiri, Manas, Teesta, Dhansiri, Kopili) are all major tributaries of the Brahmaputra river.",
+      "explanationHindi": "D. 1, 2 और 3\n\n✔️ कथन 1, 2 और 3 तीनों सही हैं: दिबांग, कामेंग और लोहित तीनों ही ब्रह्मपुत्र नदी की प्रमुख सहायक नदियाँ हैं।"
+    },
+    {
+      "type": "normal",
+      "question": "[UPSC Prelims 2014]\nConsider the following rivers :\n1. Barak\n2. Lohit\n3. Subansiri\nWhich of the above flows/flow through Arunachal Pradesh?",
+      "questionHindi": "[UPSC Prelims 2014]\nनिम्नलिखित नदियों पर विचार कीजिए :\n1. बराक\n2. लोहित\n3. सुबनसिरि\nउपर्युक्त में से कौन-सी अरुणाचल प्रदेश से होकर बहती है/हैं?",
+      "options": [
+        "1 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "optionsHindi": [
+        "केवल 1",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3"
+      ],
+      "answer": 1,
+      "explanation": "B. 2 and 3 only\n\n❌ Statement 1 is incorrect: The Barak river originates in Manipur hills and flows through Manipur, Mizoram, and Assam into Bangladesh (as Surma/Meghna)—it does NOT flow through Arunachal Pradesh.\n✔️ Statements 2 and 3 are correct: Both Lohit and Subansiri are major tributaries of the Brahmaputra that flow through Arunachal Pradesh.",
+      "explanationHindi": "B. केवल 2 और 3\n\n❌ कथन 1 गलत है: बराक नदी मणिपुर, मिजोरम और असम से होकर बहती है, अरुणाचल प्रदेश से नहीं।\n✔️ कथन 2 और 3 सही हैं: लोहित और सुबनसिरि दोनों ब्रह्मपुत्र की प्रमुख सहायक नदियाँ हैं जो अरुणाचल प्रदेश से होकर बहती हैं।"
+    },
+    {
+      "type": "normal",
+      "question": "[UPSC Prelims 2014]\nConsider the following pairs :\nWetlands — Confluence of rivers\n1. Harike Wetlands : Confluence of Beas and Satluj/Sutlej\n2. Keoladeo Ghana National Park : Confluence of Banas and Chambal\n3. Kolleru Lake : Confluence of Musi and Krishna\nWhich of the above pairs is/are correctly matched?",
+      "questionHindi": "[UPSC Prelims 2014]\nनिम्नलिखित युग्मों पर विचार कीजिए :\nआर्द्रभूमि — नदियों का संगम\n1. हरिक आर्द्रभूमि : ब्यास और सतलुज का संगम\n2. केवलादेव घना राष्ट्रीय उद्यान : बनास और चम्बल का संगम\n3. कोलेरू झील : मुसी और कृष्णा का संगम\nउपर्युक्त युग्मों में से कौन-सा/से सही सुमेलित है/हैं?",
+      "options": [
+        "1 only",
+        "2 and 3 only",
+        "1 and 3 only",
+        "1, 2 and 3"
+      ],
+      "optionsHindi": [
+        "केवल 1",
+        "केवल 2 और 3",
+        "केवल 1 और 3",
+        "1, 2 और 3"
+      ],
+      "answer": 0,
+      "explanation": "A. 1 only\n\n✔️ Pair 1 is correct: Harike Wetland (Punjab) is located at the confluence of the Beas and Sutlej rivers.\n❌ Pair 2 is incorrect: Keoladeo Ghana National Park (Bharatpur, Rajasthan) is fed by the Gambhir and Banganga rivers, NOT Banas and Chambal.\n❌ Pair 3 is incorrect: Kolleru Lake (Andhra Pradesh) lies between the deltas of the Godavari and Krishna rivers (fed by Budameru and Tammileru), NOT the confluence of Musi and Krishna.",
+      "explanationHindi": "A. केवल 1\n\n✔️ युग्म 1 सही है: हरिक आर्द्रभूमि (पंजाब) ब्यास और सतलुज नदियों के संगम पर स्थित है।\n❌ युग्म 2 गलत है: केवलादेव घना राष्ट्रीय उद्यान (भरतपुर, राजस्थान) गंभीर और बाणगंगा नदियों के संगम पर है, न कि बनास और चंबल के।\n❌ युग्म 3 गलत है: कोलेरू झील (आंध्र प्रदेश) गोदावरी और कृष्णा डेल्टा के बीच स्थित है (मुसी और कृष्णा के संगम पर नहीं)।"
+    },
+    {
+      "type": "normal",
+      "question": "[UPSC Prelims 2011]\nThe Brahmaputra, Irrawady and Mekong rivers originate in Tibet and flow through narrow and parallel mountain ranges in their upper reaches. Of these rivers, Brahmaputra makes a \"U\" turn in its course to flow into India. This \"U\" turn is due to",
+      "questionHindi": "[UPSC Prelims 2011]\nतिब्बत में उत्पत्ति पाने वाली ब्रह्मपुत्र, ईरावदी और मैकांग नदियां अपने ऊपरी पाटों में संकीर्ण और समांतर पर्वत श्रेणियों से होकर प्रवाहित होती हैं। इन नदियों में ब्रह्मपुत्र भारत में प्रविष्ट होने से ठीक पहले अपने प्रवाह में एक यू-टर्न (U-turn) लेती है। यह यू-टर्न क्यों बनता है ?",
+      "options": [
+        "Uplift of folded Himalayan series",
+        "Syntaxial bending of geologically young Himalayas",
+        "Geo-tectonic disturbance in the tertiary folded mountain chains",
+        "Both (a) and (b) above"
+      ],
+      "optionsHindi": [
+        "वलित हिमालय श्रेणियों के उत्थान के कारण",
+        "भूवैज्ञानिकीय तरुण हिमालय के अक्षसंघीय नमन के कारण",
+        "तृतीय कल्पीय वलित पर्वत-मालाओं में भूविवर्तनीक विक्षोभ के कारण",
+        "इस संदर्भ में उपर्युक्त (a) और (b) दोनों कारण तर्कसंगत हैं"
+      ],
+      "answer": 1,
+      "explanation": "B. Syntaxial bending of geologically young Himalayas\n\nThe Brahmaputra river (known as the Yarlung Tsangpo in Tibet) flows eastward parallel to the main Himalayan range before making a sharp hairpin bend around Mount Namcha Barwa (7,782 m) to enter Arunachal Pradesh as the Dihang/Siang.\n\n✔️ Option B is correct: This sharp \"U\" turn (Great Bend of the Yarlung Tsangpo) is caused by the **Eastern Syntaxial Bend** of the geologically young Himalayas—a knee-bend geological structure formed where the Indian tectonic plate collides and indents into the Eurasian plate at the eastern extremity of the Himalayas.\n❌ Options A, C, and D are incorrect as specific explanations for the hairpin U-turn.",
+      "explanationHindi": "B. भूवैज्ञानिकीय तरुण हिमालय के अक्षसंघीय नमन के कारण\n\nतिब्बत में 'यारलुंग त्सांगपो' के नाम से बहने वाली ब्रह्मपुत्र नदी पूर्व की ओर बहते हुए 'नामचा बरवा' पर्वत शिखर के पास अचानक तीखा मोड़ (U-turn) लेकर अरुणाचल प्रदेश (भारत) में दिहांग के रूप में प्रवेश करती है।\n\n✔️ विकल्प B सही है: हिमालय के पूर्वी छोर पर भारतीय प्लेट और यूरेशियन प्लेट के टकराव के कारण युवा हिमालय पर्वत श्रेणी में हेयरपिन की भांति एक तीव्र मोड़ पड़ा है, जिसे भूगोल में **'अक्षसंघीय नमन' (Syntaxial bending)** कहा जाता है। इसी पूर्वी अक्षसंघीय मोड़ के कारण ब्रह्मपुत्र नदी यू-टर्न लेती है।\n❌ विकल्प A, C और D गलत हैं।"
+    },
+    {
+      "type": "normal",
+      "question": "[UPSC Prelims 2010]\nWhich rivers pass through Himachal Pradesh?",
+      "questionHindi": "[UPSC Prelims 2010]\nहिमाचल प्रदेश से होकर बहने वाली नदियाँ कौन-सी हैं?",
+      "options": [
+        "Beas and Chenab only",
+        "Beas and Ravi only",
+        "Chenab, Ravi and Satluj only",
+        "Beas, Chenab, Ravi, Satluj and Yamuna"
+      ],
+      "optionsHindi": [
+        "केवल ब्यास और चेनाब",
+        "केवल ब्यास और रावी",
+        "केवल चेनाब, रावी और सतलुज",
+        "ब्यास, चेनाब, रावी, सतलुज और यमुना"
+      ],
+      "answer": 3,
+      "explanation": "Correct Option: (d) Beas, Chenab, Ravi, Satluj and Yamuna.\n✔️ All five rivers—Beas, Chenab (Chandra-Bhaga), Ravi, Satluj, and Yamuna (along the Sirmaur border with Uttarakhand)—flow through Himachal Pradesh.",
+      "explanationHindi": "सही उत्तर: (d) ब्यास, चेनाब, रावी, सतलुज और यमुना।\n✔️ ये पाँचों नदियाँ हिमाचल प्रदेश से होकर प्रवाहित होती हैं।"
+    },
+    {
+      "type": "normal",
+      "question": "[UPSC Prelims 2009]\nThe Dul Hasti Power Station is based on which one of the following rivers?",
+      "questionHindi": "[UPSC Prelims 2009]\nदुलहस्ती (Dul Hasti) विद्युत केंद्र किस नदी पर स्थित है?",
+      "options": [
+        "Beas",
+        "Chenab",
+        "Ravi",
+        "Sutlej"
+      ],
+      "optionsHindi": [
+        "ब्यास",
+        "चेनाब",
+        "रावी",
+        "सतलुज"
+      ],
+      "answer": 1,
+      "explanation": "Correct Option: (b) Chenab.\n✔️ Dul Hasti Hydroelectric Plant (Kishtwar, J&K) is built on the Chenab River.",
+      "explanationHindi": "सही उत्तर: (b) चेनाब।\n✔️ दुलहस्ती जलविद्युत परियोजना जम्मू-कश्मीर में चेनाब नदी पर स्थित है।"
+    },
+    {
+      "type": "normal",
+      "question": "[UPSC Prelims 2009]\nWhich one of the following rivers does NOT originate in India?",
+      "questionHindi": "[UPSC Prelims 2009]\nनिम्नलिखित में से किस नदी का उद्गम भारत में नहीं होता?",
+      "options": [
+        "Beas",
+        "Chenab",
+        "Ravi",
+        "Sutlej"
+      ],
+      "optionsHindi": [
+        "ब्यास",
+        "चेनाब",
+        "रावी",
+        "सतलुज"
+      ],
+      "answer": 3,
+      "explanation": "Correct Option: (d) Sutlej.\n✔️ Sutlej originates in Tibet (Rakshastal near Mount Kailash), whereas Beas, Chenab, and Ravi originate in Himachal Pradesh, India.",
+      "explanationHindi": "सही उत्तर: (d) सतलुज।\n✔️ सतलुज का उद्गम तिब्बत (राक्षसताल) में होता है, जबकि ब्यास, चेनाब व रावी भारत (हिमाचल प्रदेश) से निकलती हैं।"
+    },
+    {
+      "type": "normal",
+      "question": "[UPSC Prelims 2008]\nConsider the following pairs (Tributary River : Main River):\n1. Chambal : Narmada\n2. Sone : Yamuna\n3. Manas : Brahmaputra\nWhich of the pairs given above is/are correctly matched?",
+      "questionHindi": "[UPSC Prelims 2008]\nनिम्नलिखित युग्मों पर विचार कीजिए (सहायक नदी : मुख्य नदी):\n1. चम्बल : नर्मदा\n2. सोन : यमुना\n3. मानस : ब्रह्मपुत्र\nउपर्युक्त में से कौन-सा/से युग्म सही सुमेलित है/हैं?",
+      "options": [
+        "1, 2 and 3",
+        "1 and 2 only",
+        "2 and 3 only",
+        "3 only"
+      ],
+      "optionsHindi": [
+        "1, 2 और 3",
+        "केवल 1 और 2",
+        "केवल 2 और 3",
+        "केवल 3"
+      ],
+      "answer": 3,
+      "explanation": "Correct Option: (d) 3 only.\n❌ 1. Chambal is a tributary of the Yamuna.\n❌ 2. Sone is a tributary of the Ganga.\n✔️ 3. Manas is a major right-bank tributary of the Brahmaputra.",
+      "explanationHindi": "सही उत्तर: (d) केवल 3।\n✔️ 3. मानस ब्रह्मपुत्र की सहायक नदी है (चम्बल यमुना की और सोन गंगा की सहायक नदी है)।"
+    },
+    {
+      "type": "normal",
+      "question": "[UPSC Prelims 2008]\nOn which river is the Tehri Hydropower Complex located?",
+      "questionHindi": "[UPSC Prelims 2008]\nटिहरी जलविद्युत परियोजना किस नदी पर स्थित है?",
+      "options": [
+        "Alaknanda",
+        "Bhagirathi",
+        "Dhauliganga",
+        "Mandakini"
+      ],
+      "optionsHindi": [
+        "अलकनंदा",
+        "भागीरथी",
+        "धौलीगंगा",
+        "मंदाकिनी"
+      ],
+      "answer": 1,
+      "explanation": "Correct Option: (b) Bhagirathi.\n✔️ Tehri Dam is built across the Bhagirathi River in Uttarakhand.",
+      "explanationHindi": "सही उत्तर: (b) भागीरथी।"
+    },
+    {
+      "type": "normal",
+      "question": "[UPSC Prelims 2006]\nFrom North towards South, which one of the following is the correct sequence of the given rivers in India?",
+      "questionHindi": "[UPSC Prelims 2006]\nउत्तर से दक्षिण की ओर, भारत में दी गई नदियों का सही क्रम निम्नलिखित में से कौन-सा है?",
+      "options": [
+        "Shyok - Spiti - Zaskar - Satluj",
+        "Shyok - Zaskar - Spiti - Satluj",
+        "Zaskar - Shyok - Satluj - Spiti",
+        "Zaskar - Satluj - Shyok - Spiti"
+      ],
+      "optionsHindi": [
+        "श्योक - स्पीति - ज़ांस्कर - सतलुज",
+        "श्योक - ज़ांस्कर - स्पीति - सतलुज",
+        "ज़ांस्कर - श्योक - सतलुज - स्पीति",
+        "ज़ांस्कर - सतलुज - श्योक - स्पीति"
+      ],
+      "answer": 1,
+      "explanation": "Correct Option: B (Shyok - Zaskar - Spiti - Satluj). ✔️ Moving North to South: Shyok (northern Ladakh) → Zaskar (Ladakh) → Spiti (Himachal Pradesh) → Satluj (southern HP/Punjab).",
+      "explanationHindi": "सही विकल्प: B (श्योक - ज़ांस्कर - स्पीति - सतलुज)। ✔️ उत्तर से दक्षिण क्रम: श्योक (लद्दाख) → ज़ांस्कर → स्पीति (हिमाचल) → सतलुज।"
+    },
+    {
+      "type": "normal",
+      "question": "[UPSC Prelims 2005]\nGandhi Sagar Dam is a part of which one of the following?",
+      "questionHindi": "[UPSC Prelims 2005]\nगांधी सागर बांध निम्नलिखित में से किस परियोजना का हिस्सा है?",
+      "options": [
+        "Chambal Project",
+        "Kosi Project",
+        "Damodar Valley Project",
+        "Bhakra Nangal Project"
+      ],
+      "optionsHindi": [
+        "चंबल परियोजना",
+        "कोसी परियोजना",
+        "दामोदर घाटी परियोजना",
+        "भाखड़ा नांगल परियोजना"
+      ],
+      "answer": 0,
+      "explanation": "Correct Option: A (Chambal Project). ✔️ Gandhi Sagar Dam (Mandsaur, MP) is one of the four major dams of the Chambal Valley Project.",
+      "explanationHindi": "सही विकल्प: A (चंबल परियोजना)। ✔️ गांधी सागर बांध (मध्य प्रदेश) चंबल नदी घाटी परियोजना का हिस्सा है।"
+    }
+  ]
+}
